@@ -1,0 +1,1424 @@
+{
+  "generated": "2026-11-28T16:30:06.848419",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 40,
+      "top": [
+        {
+          "headline": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+          "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
+          "summary": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 36,
+      "top": [
+        {
+          "headline": "Putin unveils new nuclear submarine",
+          "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+          "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+          "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 12,
+      "top": [
+        {
+          "headline": "Musk says Google is interested in renting more computing capacity from SpaceX",
+          "summary": "Demand for computing infrastructure has surged since generative AI services were introduced, prompting technology companies to invest heavily in data centers.",
+          "impact": "bullish",
+          "source": "CNBC World",
+          "score": 9.9,
+          "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
+          "summary": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, where they deliberately reduce the amount of energy produced by solar and wind farms in order to not overwhelm the energy grid. But a new MIT study asks: what if that excess clean energy could be used to power some of the United States’ dirtiest sectors?…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 9.8,
+          "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Rischio Nvidia in ETF a singola azione",
+          "summary": "Le oscillazioni di Nvidia aumentano la volatilità di ETF settoriali e a singola azione, spingendo gli investitori a riconsiderare l’esposizione in tech e semiconduttori.",
+          "impact": "bearish",
+          "source": "CNBC Finance",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Financials": {
+      "count": 13,
+      "top": [
+        {
+          "headline": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+          "summary": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
+          "impact": "neutral",
+          "source": "CNBC Finance",
+          "score": 9.9,
+          "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
+          "summary": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company’s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in advance to avoid exposure to short-term price volatility.  As much as 69 per cent of the firm’s fuel consumption for the year to September had been hedged at “favourable rates” compared to current prices, Jarvis said. But other…",
+          "impact": "mixed",
+          "source": "OilPrice",
+          "score": 9.7,
+          "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Energy": {
+      "count": 33,
+      "top": [
+        {
+          "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+          "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
+          "summary": "",
+          "impact": "neutral",
+          "source": "Bank of Japan",
+          "score": 10.0,
+          "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
+          "summary": "US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent. In a Truth Social post, Trump wrote that during recent talks in China with Putin, he pressed the Russian leader to \"pull back all military aggression against territories throughout Europe, in the hopes that a deal can be made between Russia and Ukraine, and made quickly.\" Describing the conflict as a \"complete…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 31,
+      "top": [
+        {
+          "headline": "Iraq Boosts Oil Exports to 3.6 Million Barrels per Day",
+          "summary": "Iraq has raised its oil exports to 3.6 million barrels per day (bpd), its oil minister said as OPEC’s second-largest producer seeks a much higher production capacity and quota baselines from the cartel. Iraq’s oil exports increased to 3.6 million bpd, Oil Minister Basim Mohammed Khudair Al-Abadi told the Iraqi News Agency (INA) in an interview this week. In October, Iraq was estimated to have exported 3.4 million bpd, up from just 2.65 million bpd in September, as the Gulf producer raised shipments from the Strait of Hormuz, via the…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Boosts-Oil-Exports-to-36-Million-Barrels-per-Day.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong",
+          "summary": "Russian businesses in Hong Kong are finding ways to overcome hurdles brought about by Western-led sanctions, the country’s top diplomat in the city has said, noting that the issue is part of an “ongoing dialogue” with authorities and he hopes more Russian cultural events will take centre stage in the financial hub.\nAnatoly Kargapolov, Russia’s consul general in Hong Kong, said that the country’s firms showed growing interest in the city despite what he described as “obstacles”, with...",
+          "impact": "neutral",
+          "source": "SCMP",
+          "score": 10.0,
+          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376084/trade-gold-and-culture-russian-envoy-pushes-closer-ties-hong-kong",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+          "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 9.8,
+          "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 5,
+      "top": [
+        {
+          "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+          "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 9.9,
+          "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
+          "summary": "Iraq is negotiating with OPEC for permission to produce more oil, Oil Minister Basim Mohammed Khudair said Friday, arguing that the country needs a higher production ceiling to develop its energy infrastructure. The request comes ahead of Sunday's OPEC+ meetings on production policy for 2027. For now, Iraq isn't likely to get what it wants. Three sources told Reuters that OPEC+ members have agreed in principle to leave their production quotas unchanged for the first quarter of 2027. That is not yet an official decision, and the group still has…",
+          "impact": "bearish",
+          "source": "OilPrice",
+          "score": 9.7,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+          "summary": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026  Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of recurring Houthi strikes on key Saudi energy infrastructure, such as the Jizan and Ras Tanura refineries. Defying claims of an impending oversupply, the physical side of oil markets seems to be insinuating shortages again, with Dated Brent nearing…",
+          "impact": "mixed",
+          "source": "OilPrice",
+          "score": 9.7,
+          "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 23,
+      "top": [
+        {
+          "headline": "Tai Po fire: remembering the victims",
+          "summary": "Hong Kong is still healing, one year after a devastating inferno engulfed Tai Po’s Wang Fuk Court residential complex. Survivors are trying to move forward while grieving loved ones – parents, spouses, siblings and children – whom they lost without the chance to say goodbye.\nThe South China Morning Post has created a full-page infographic to remember the 168 people killed in the fire. The petals symbolise the lives lost – people held forever in the hearts of their families, friends and the...",
+          "impact": "neutral",
+          "source": "SCMP",
+          "score": 9.7,
+          "link": "https://www.scmp.com/news/hong-kong/society/article/3375926/tai-po-fire-remembering-victims",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Nvidia crea turbolenza nei mercati",
+          "summary": "Le oscillazioni di Nvidia spingono gli ETF tecnologici verso la volatilità, influenzando il mercato ampio.",
+          "impact": "bearish",
+          "source": "CNBC Finance",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Bessent cambia rotta su Nvidia: impatto su Trump e Cina",
+          "summary": "Il cambio di posizione di Bessent su Nvidia potrebbe spingere i titoli tecnologici verso la ribalta, influenzando i fondi ETF di settore.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 10,
+      "top": [
+        {
+          "headline": "Philip R. Lane: Climate change and monetary policy",
+          "summary": "",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Decisioni ECB: impatto su mercato e obbligazioni",
+          "summary": "Le decisioni del Consiglio direttivo dell’ECB influenzano la liquidità e i rendimenti dei titoli di stato, con potenziali effetti sul mercato azionario e obbligazionario europeo.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 9.4,
+          "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "AI boom rischia recessione, data center ancora attraente",
+          "summary": "Il boom dell’IA potrebbe innescare una recessione, ma i data center rimangono un’opportunità di investimento. Gli ETF tecnologici potrebbero subire pressione a breve termine.",
+          "impact": "bearish",
+          "source": "CNBC Finance",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Consumers": {
+      "count": 4,
+      "top": [
+        {
+          "headline": "OpenAI contesta Apple per presunti segreti commerciali",
+          "summary": "La causa potrebbe indebolire la fiducia nei settori tecnologici, spingendo gli investitori a ridurre l’esposizione in ETF di tecnologia e semiconduttori.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Prezzi giocattoli in aumento: consumatori riducono spese",
+          "summary": "L’inflazione e i costi energetici spingono i consumatori a tagliare le spese di viaggio e regali, pressando i fondi azionari di consumo e l’indice di mercato generale.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 7.4,
+          "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+          "etf_tickers": [
+            "SPY",
+            "XLY"
+          ]
+        },
+        {
+          "headline": "Pagamenti con carta superano contanti nei negozi",
+          "summary": "L’adozione crescente delle carte nei punti vendita indica un cambiamento nei comportamenti di spesa, con potenziale impatto positivo sui titoli di consumo e sul mercato azionario globale.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 7.4,
+          "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+          "etf_tickers": []
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "rotazione verso tecnologia",
+      "source": "CNBC Finance",
+      "score": 8.1
+    },
+    {
+      "signal": "Tech & Semiconductors",
+      "source": "CNBC Finance",
+      "score": 8.1
+    },
+    {
+      "signal": "possibile rotazione verso ETF di mercato più ampio",
+      "source": "CNBC World",
+      "score": 7.4
+    },
+    {
+      "signal": "International",
+      "source": "CNBC World",
+      "score": 7.4
+    },
+    {
+      "signal": "rotazione verso settori a basso tasso di interesse",
+      "source": "CNBC Economy",
+      "score": 7.4
+    }
+  ],
+  "articles": [
+    {
+      "title": "Philip R. Lane: Climate change and monetary policy",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+      "date": "2026-11-23 14:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "date": "2026-11-23 10:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
+      "date": "2026-11-28 13:42",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Putin unveils new nuclear submarine",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
+      "date": "2026-11-28 13:32",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
+      "date": "2026-11-28 12:56",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
+      "date": "2026-11-28 09:35",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28 10:34",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-27 18:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-27 18:42",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and Payments: Transitioning Toward a New Paradigm)",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261127a.htm",
+      "date": "2026-11-27 01:15",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trump Urges Putin to End Aggression as Europe Braces for U.S. Military Cuts",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "US President Donald Trump has called on Russian President Vladimir Putin to halt all military aggression in Europe to pave the way for a Ukraine peace deal, even as Washington postpones a major overhaul of its military footprint on the Continent. In a Truth Social post, Trump wrote that during recent talks in China with Putin, he pressed the Russian leader to \"pull back all military aggression against territories throughout Europe, in the hopes that a deal can be made between Russia and Ukraine, and made quickly.\" Describing the conflict as a \"complete…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Geopolitics/Europe/Trump-Urges-Putin-to-End-Aggression-as-Europe-Braces-for-US-Military-Cuts.html",
+      "date": "2026-11-27 15:00",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iraq Boosts Oil Exports to 3.6 Million Barrels per Day",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iraq has raised its oil exports to 3.6 million barrels per day (bpd), its oil minister said as OPEC’s second-largest producer seeks a much higher production capacity and quota baselines from the cartel. Iraq’s oil exports increased to 3.6 million bpd, Oil Minister Basim Mohammed Khudair Al-Abadi told the Iraqi News Agency (INA) in an interview this week. In October, Iraq was estimated to have exported 3.4 million bpd, up from just 2.65 million bpd in September, as the Gulf producer raised shipments from the Strait of Hormuz, via the…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Boosts-Oil-Exports-to-36-Million-Barrels-per-Day.html",
+      "date": "2026-11-27 11:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Russian businesses in Hong Kong are finding ways to overcome hurdles brought about by Western-led sanctions, the country’s top diplomat in the city has said, noting that the issue is part of an “ongoing dialogue” with authorities and he hopes more Russian cultural events will take centre stage in the financial hub.\nAnatoly Kargapolov, Russia’s consul general in Hong Kong, said that the country’s firms showed growing interest in the city despite what he described as “obstacles”, with...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376084/trade-gold-and-culture-russian-envoy-pushes-closer-ties-hong-kong",
+      "date": "2026-11-28 01:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
+      "date": "2026-11-24 13:33",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Demand for computing infrastructure has surged since generative AI services were introduced, prompting technology companies to invest heavily in data centers.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "date": "2026-11-28 10:50",
+      "score": 9.9,
+      "impact": "bullish",
+      "sectors": [
+        "Consumers",
+        "Industrials",
+        "Real Estate",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Consumers",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-27 06:09",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "SAP is reportedly considering cutting 10,000 jobs as it reshapes its software business around AI.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "date": "2026-11-27 14:52",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
+      "date": "2026-11-28 13:12",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The perfect storm behind Congo’s deadliest Ebola outbreak",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
+      "date": "2026-11-28 11:27",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "As the scale and reach of variable renewable energies expand around the world, more and more clean energy is being produced. However, more and more of that clean energy is also going to waste. In order to balance energy supply and demand, electric utilities rely on a process called curtailment, where they deliberately reduce the amount of energy produced by solar and wind farms in order to not overwhelm the energy grid. But a new MIT study asks: what if that excess clean energy could be used to power some of the United States’ dirtiest sectors?…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Wasted-Wind-and-Solar-Power-Could-Run-Factories-and-Data-Centers.html",
+      "date": "2026-11-28 00:00",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Ukraine’s Shadow War in Africa",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The continent is increasingly becoming a proxy theater in the Russia-Ukraine conflict.",
+      "source": "Foreign Policy",
+      "link": "https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/",
+      "date": "2026-11-26 00:00",
+      "score": 9.7,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iraq is negotiating with OPEC for permission to produce more oil, Oil Minister Basim Mohammed Khudair said Friday, arguing that the country needs a higher production ceiling to develop its energy infrastructure. The request comes ahead of Sunday's OPEC+ meetings on production policy for 2027. For now, Iraq isn't likely to get what it wants. Three sources told Reuters that OPEC+ members have agreed in principle to leave their production quotas unchanged for the first quarter of 2027. That is not yet an official decision, and the group still has…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html",
+      "date": "2026-11-27 17:30",
+      "score": 9.7,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The Oil Glut Everyone Expected Is Looking Increasingly Elusive",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Brent rebounded to $96 as Houthi attacks and tightening physical supplies raise the prospect of $100 oil despite oversupply forecasts. Friday, November 27, 2026  Oil prices are set to post a slight weekly gain, ending a three-week cold streak, with ICE Brent moving up to $96 per barrel on the back of recurring Houthi strikes on key Saudi energy infrastructure, such as the Jizan and Ras Tanura refineries. Defying claims of an impending oversupply, the physical side of oil markets seems to be insinuating shortages again, with Dated Brent nearing…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Glut-Everyone-Expected-Is-Looking-Increasingly-Elusive.html",
+      "date": "2026-11-27 17:04",
+      "score": 9.7,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Soaring Fuel Prices Threaten to Push More Airlines Into Bankruptcy",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "More airlines could soon collapse, the boss of Easyjet has warned, as soaring fuel costs push carriers to the brink. Kenton Jarvis, the company’s chief executive, said Easyjet had sought to swerve the surge in jet fuel prices via a process known as hedging, in which fuel contracts are bought in advance to avoid exposure to short-term price volatility.  As much as 69 per cent of the firm’s fuel consumption for the year to September had been hedged at “favourable rates” compared to current prices, Jarvis said. But other…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Soaring-Fuel-Prices-Threaten-to-Push-More-Airlines-Into-Bankruptcy.html",
+      "date": "2026-11-27 17:00",
+      "score": 9.7,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Tai Po fire: remembering the victims",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Hong Kong is still healing, one year after a devastating inferno engulfed Tai Po’s Wang Fuk Court residential complex. Survivors are trying to move forward while grieving loved ones – parents, spouses, siblings and children – whom they lost without the chance to say goodbye.\nThe South China Morning Post has created a full-page infographic to remember the 168 people killed in the fire. The petals symbolise the lives lost – people held forever in the hearts of their families, friends and the...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3375926/tai-po-fire-remembering-victims",
+      "date": "2026-11-26 10:21",
+      "score": 9.7,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "headline_it": "Decisioni ECB: impatto su mercato e obbligazioni",
+      "summary_it": "Le decisioni del Consiglio direttivo dell’ECB influenzano la liquidità e i rendimenti dei titoli di stato, con potenziali effetti sul mercato azionario e obbligazionario europeo.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "date": "2026-11-27 14:00",
+      "score": 9.4,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": "Bonds"
+    },
+    {
+      "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
+      "headline_it": "Rischio Nvidia in ETF a singola azione",
+      "summary_it": "Le oscillazioni di Nvidia aumentano la volatilità di ETF settoriali e a singola azione, spingendo gli investitori a riconsiderare l’esposizione in tech e semiconduttori.",
+      "summary_en": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's  sharp losses and latest comeback.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
+      "date": "2026-11-26 16:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Semiconductor chips are the new oil. Here's why",
+      "headline_it": "Chip semiconductori superano petrolio e gas",
+      "summary_it": "Domanda AI spinge esportazioni di chip oltre petrolio, favorendo ETF di tecnologia e mercato ampio.",
+      "summary_en": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+      "date": "2026-11-26 17:52",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": "rotazione verso tecnologia"
+    },
+    {
+      "title": "Beware higher correlation but nab high U.S. credit yields, fund managers say",
+      "headline_it": "AI boom rischia recessione, data center ancora attraente",
+      "summary_it": "Il boom dell’IA potrebbe innescare una recessione, ma i data center rimangono un’opportunità di investimento. Gli ETF tecnologici potrebbero subire pressione a breve termine.",
+      "summary_en": "The AI boom could trigger a recession, but data centers remain an attractive investment opportunity, a hedge fund manager said.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/26/mispricing-risk-fund-managers-ai-volatility.html",
+      "date": "2026-11-26 05:36",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Liesman: Nvidia whiplash tests Kevin Warsh’s push to read market signals",
+      "headline_it": "Nvidia crea turbolenza nei mercati",
+      "summary_it": "Le oscillazioni di Nvidia spingono gli ETF tecnologici verso la volatilità, influenzando il mercato ampio.",
+      "summary_en": "The extreme market gyrations and the drama surrounding Nvidia this past week have highlighted the dilemma facing Federal Reserve Chairman Kevin Warsh.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
+      "date": "2026-11-27 13:29",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "headline_it": "Ritorno di Huang: AI oltre i chip",
+      "summary_it": "Il ritorno di Huang evidenzia che la corsa AI USA‑Cina coinvolge talento oltre i semiconduttori, rafforzando gli ETF di tecnologia e di mercato ampio.",
+      "summary_en": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "date": "2026-11-25 14:29",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": "Tech & Semiconductors"
+    },
+    {
+      "title": "OpenAI countersues Apple for stealing trade secrets",
+      "headline_it": "OpenAI contesta Apple per presunti segreti commerciali",
+      "summary_it": "La causa potrebbe indebolire la fiducia nei settori tecnologici, spingendo gli investitori a ridurre l’esposizione in ETF di tecnologia e semiconduttori.",
+      "summary_en": "Apple in July sued OpenAI and two former employees, alleging misappropriation of its trade secrets to benefit the ChatGPT owner's foray into consumer hardware.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
+      "date": "2026-11-27 23:07",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Consumers",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Peterson: Here’s what Bessent’s about-face on Jensen Huang reveals about Trump and China",
+      "headline_it": "Bessent cambia rotta su Nvidia: impatto su Trump e Cina",
+      "summary_it": "Il cambio di posizione di Bessent su Nvidia potrebbe spingere i titoli tecnologici verso la ribalta, influenzando i fondi ETF di settore.",
+      "summary_en": "Treasury Secretary Scott Bessent was becoming the face of an emerging harder line on Nvidia— until he reversed course",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-trump-bessent-china.html",
+      "date": "2026-11-23 21:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "These tech stocks may let you play defense without giving up on AI",
+      "headline_it": "Azioni tech difensive ma non rinunciano all'IA",
+      "summary_it": "Le aziende Amphenol, CDW, Sensata e TE Connectivity mostrano resistenza in scenari di stress, offrendo esposizione tecnologica con minore volatilità. Potenziale attrazione per investitori in cerca di stabilità senza rinunciare all'innovazione AI.",
+      "summary_en": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
+      "date": "2026-11-28 12:30",
+      "score": 7.4,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
+      "headline_it": "Oregon amplia revisione delle richieste di danni da incendi",
+      "summary_it": "La decisione della Corte Suprema di Oregon potrebbe aumentare i pagamenti verso PacifiCorp, spingendo i prezzi delle azioni del settore energia verso il basso e indebolendo gli ETF correlati.",
+      "summary_en": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
+      "date": "2026-11-28 13:46",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "XLE"
+      ],
+      "rotation": "possibile rotazione verso ETF di mercato più ampio"
+    },
+    {
+      "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends ‘whenever I want it’",
+      "headline_it": "Attacco aerei droni in Kuwait: tensioni Iran-USA",
+      "summary_it": "L'attacco ha aumentato le tensioni geopolitiche, potenzialmente spingendo i mercati verso la cautela, con impatti negativi su ETF di settori sensibili alla geopolitica.",
+      "summary_en": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
+      "date": "2026-11-27 03:30",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": "International"
+    },
+    {
+      "title": "Liesman: Why Greenspan could bet on productivity — and Warsh needs to hike",
+      "headline_it": "Greenspan e Warsh: produttività vs tassi",
+      "summary_it": "Il commento suggerisce che un aumento dei tassi da parte di Warsh potrebbe frenare la crescita tecnologica, penalizzando gli ETF di settore e l’indice globale.",
+      "summary_en": "Alan Greenspan famously held the line on interest rates because he believed in the productivity promise of the internet boom. Why can't Kevin Warsh do the same?",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/25/kevin-warsh-greenspan-fed-rates-ai-inflation.html",
+      "date": "2026-11-25 21:56",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": "rotazione verso settori a basso tasso di interesse"
+    },
+    {
+      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
+      "headline_it": "Prezzi giocattoli in aumento: consumatori riducono spese",
+      "summary_it": "L’inflazione e i costi energetici spingono i consumatori a tagliare le spese di viaggio e regali, pressando i fondi azionari di consumo e l’indice di mercato generale.",
+      "summary_en": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
+      "date": "2026-11-27 21:45",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Consumers",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "XLY"
+      ],
+      "rotation": "Shift verso settori difensivi"
+    },
+    {
+      "title": "Why France is at risk of recession — and what could keep it out of one",
+      "headline_it": "Francia in pericolo di recessione",
+      "summary_it": "La crescita rimane incertezza, con settori chiave come difesa e energia che mostrano resilienza. Gli ETF di mercato ampio potrebbero subire pressione a causa del rischio di rallentamento.",
+      "summary_en": "Bank of France Governor Emmanuel Moulin told CNBC he still expects growth, pointing to resilience in sectors including defense, aerospace and electricity.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/24/france-recession-risk-pmi.html",
+      "date": "2026-11-24 11:15",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Energy",
+        "Financials",
+        "Industrials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": "Broad Market → Energy"
+    },
+    {
+      "title": "Card payments edge past cash in shops; euro area consumers want both",
+      "headline_it": "Pagamenti con carta superano contanti nei negozi",
+      "summary_it": "L’adozione crescente delle carte nei punti vendita indica un cambiamento nei comportamenti di spesa, con potenziale impatto positivo sui titoli di consumo e sul mercato azionario globale.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+      "date": "2026-11-25 10:00",
+      "score": 7.4,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Consumers",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": "Consumers"
+    },
+    {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "headline_it": "Regolamentazione credito al consumo: impatto minimo",
+      "summary_it": "Le nuove soglie di soglia per i requisiti di trasparenza non alterano immediatamente la performance degli ETF di mercato ampio.",
+      "summary_en": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "date": "2026-11-25 20:00",
+      "score": 6.8,
+      "impact": "bullish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "headline_it": "Limiti di prestito per esenzioni valutazione ipoteca",
+      "summary_it": "Le nuove soglie riducono i requisiti di valutazione per prestiti ipotecari di medio valore, con impatto moderato sui fondi immobiliari e sul mercato azionario generale.",
+      "summary_en": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "date": "2026-11-25 20:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Real Estate"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VNQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "headline_it": "Verbale Fed: tassi di sconto in discussione",
+      "summary_it": "Le discussioni sulla politica dei tassi di sconto indicano una possibile cautela, con potenziali effetti moderati sui mercati azionari.",
+      "summary_en": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "date": "2026-11-24 19:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
+      "headline_it": "U.S. respinge accuse Iran suzione USS",
+      "summary_it": "La negazione degli Stati Uniti di un attacco iraniano alla USS Abraham Lincoln solleva le tensioni geopolitiche, potenzialmente spingendo i mercati verso la cautela, soprattutto nei settori energetici e di difesa.",
+      "summary_en": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
+      "date": "2026-11-28 14:06",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The Nobel-winning science turning ‘water harvesting’ into a commercial race",
+      "headline_it": "Scienza Nobel trasforma l’estrazione di acqua in mercato",
+      "summary_it": "Le nuove tecnologie di estrazione di acqua da aria potrebbero aprire opportunità per data center e comunità colpite dalla siccità, con potenziali benefici per ETF tecnologici e di mercato ampio.",
+      "summary_en": "Startups Atoco and Ahbstra are moving water-from-air machines toward commercial use, including for data centers and drought-hit communities.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/atmospheric-water-harvesting-nobel-prize-atoco-ahbstra/",
+      "date": "2026-11-26 11:01",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Boris Vujčić: Interview with Kurier",
+      "headline_it": "ECB: stabilità dei prezzi in zona euro",
+      "summary_it": "L’intervista di Vujčić sottolinea l’obiettivo di mantenere la stabilità dei prezzi, con impatto neutro sui mercati europei e potenziale effetto di stabilità sui fondi ETF che investono in azioni europee.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "date": "2026-11-28 08:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB Consumer Expectations Survey results – October 2026",
+      "headline_it": "Sondaggio ECB: aspettative dei consumatori ottobre 2026",
+      "summary_it": "I risultati indicano una moderata fiducia dei consumatori, con impatto limitato sui mercati azionari europei.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "date": "2026-11-27 09:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "headline_it": "ECB e Riksbank: accordo T2 per la Svezia",
+      "summary_it": "L’integrazione della Svezia nel sistema Target2 rafforza la stabilità del mercato europeo, con impatto minimo sui principali ETF europei.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
+      "date": "2026-11-25 17:30",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "headline_it": "ECB: resilienza in tempi di shock",
+      "summary_it": "La dichiarazione di Vujčić sottolinea la stabilità dei prezzi nell’area euro, con impatto limitato sui mercati. Gli ETF a esposizione globale rimangono stabili.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
+      "date": "2026-11-24 11:00",
+      "score": 6.1,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Meeting of 28-29 October 2026",
+      "headline_it": "ECB riunione 28-29 ottobre: nessun cambiamento immediato",
+      "summary_it": "La riunione della BCE non ha annunciato decisioni di politica monetaria, quindi l’impatto sui mercati è minimo.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
+      "date": "2026-11-26 12:30",
+      "score": 5.5,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    }
+  ]
+}

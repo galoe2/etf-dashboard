@@ -1,0 +1,674 @@
+{
+  "report_date": "November 28, 2026",
+  "week": "2026-W48",
+  "analysis": {
+    "report_date": "November 28, 2026",
+    "market_overview": {
+      "spy_1w": 1.74,
+      "qqq_1w": 0.92,
+      "breadth": "12/13",
+      "best_sector": {
+        "name": "Healthcare",
+        "w1": 6.34
+      },
+      "worst_sector": {
+        "name": "Crypto",
+        "w1": -2.3
+      },
+      "best_etf": {
+        "ticker": "XBI",
+        "desc": "Biotech Small Cap",
+        "w1": 9.98
+      },
+      "worst_etf": {
+        "ticker": "BITO",
+        "desc": "Bitcoin Futures",
+        "w1": -3.52
+      }
+    },
+    "sector_performance": {
+      "Broad Market": {
+        "w1": 2.36,
+        "m1": -5.4,
+        "m3": -6.23,
+        "m6": -4.6,
+        "y1": 9.61,
+        "y3": 63.03
+      },
+      "International": {
+        "w1": 2.63,
+        "m1": -5.14,
+        "m3": -12.05,
+        "m6": -11.57,
+        "y1": -5.68,
+        "y3": 33.18
+      },
+      "Tech & Semiconductors": {
+        "w1": 1.41,
+        "m1": -14.35,
+        "m3": -10.6,
+        "m6": -5.93,
+        "y1": 16.08,
+        "y3": 83.73
+      },
+      "Healthcare": {
+        "w1": 6.34,
+        "m1": -4.79,
+        "m3": -0.39,
+        "m6": 22.13,
+        "y1": 27.75,
+        "y3": 78.03
+      },
+      "Financials": {
+        "w1": 3.32,
+        "m1": -2.01,
+        "m3": -8.73,
+        "m6": -0.85,
+        "y1": -6.14,
+        "y3": 39.81
+      },
+      "Energy": {
+        "w1": 1.09,
+        "m1": -12.23,
+        "m3": -14.55,
+        "m6": -25.13,
+        "y1": 12.46,
+        "y3": 28.71
+      },
+      "Commodities": {
+        "w1": 3.44,
+        "m1": -11.98,
+        "m3": -25.16,
+        "m6": -25.91,
+        "y1": -5.92,
+        "y3": 74.61
+      },
+      "Real Estate": {
+        "w1": 5.35,
+        "m1": 6.81,
+        "m3": 0.91,
+        "m6": 3.52,
+        "y1": 4.12,
+        "y3": 30.55
+      },
+      "Industrials": {
+        "w1": 2.22,
+        "m1": -3.91,
+        "m3": -10.56,
+        "m6": -18.17,
+        "y1": 7.22,
+        "y3": 79.32
+      },
+      "Bonds": {
+        "w1": 0.71,
+        "m1": 0.11,
+        "m3": -1.4,
+        "m6": -2.43,
+        "y1": -2.55,
+        "y3": 12.55
+      },
+      "Crypto": {
+        "w1": -2.3,
+        "m1": -22.69,
+        "m3": -25.48,
+        "m6": -26.78,
+        "y1": -28.3,
+        "y3": 75.48
+      },
+      "Consumers": {
+        "w1": 3.58,
+        "m1": 5.54,
+        "m3": 3.26,
+        "m6": 5.62,
+        "y1": 4.12,
+        "y3": 60.18
+      },
+      "Utilities": {
+        "w1": 1.67,
+        "m1": 2.92,
+        "m3": 3.09,
+        "m6": -0.2,
+        "y1": 1.29,
+        "y3": 53.7
+      }
+    },
+    "country_performance": {
+      "United States": {
+        "w1": 2.36,
+        "m1": -5.4,
+        "m3": -6.23,
+        "m6": -4.6,
+        "y1": 9.61,
+        "y3": 63.03
+      },
+      "Europe": {
+        "w1": 1.52,
+        "m1": -1.25,
+        "m3": -6.96,
+        "m6": -2.53,
+        "y1": 9.85,
+        "y3": 62.32
+      },
+      "China": {
+        "w1": 2.56,
+        "m1": -1.93,
+        "m3": -13.68,
+        "m6": -15.27,
+        "y1": -21.74,
+        "y3": 11.92
+      },
+      "India": {
+        "w1": 1.75,
+        "m1": 11.84,
+        "m3": 5.23,
+        "m6": 8.43,
+        "y1": -1.47,
+        "y3": 17.85
+      },
+      "EM Asia": {
+        "w1": 1.49,
+        "m1": -7.73,
+        "m3": -14.15,
+        "m6": -12.75,
+        "y1": 7.64,
+        "y3": 44.49
+      },
+      "EM Latin America": {
+        "w1": 5.28,
+        "m1": -5.58,
+        "m3": -12.91,
+        "m6": -14.03,
+        "y1": -1.61,
+        "y3": 35.72
+      },
+      "EM Africa & Middle East": {
+        "w1": 1.79,
+        "m1": 3.08,
+        "m3": -7.29,
+        "m6": -5.3,
+        "y1": 1.71,
+        "y3": 30.24
+      },
+      "Other": {
+        "w1": 2.2,
+        "m1": -5.3,
+        "m3": -7.86,
+        "m6": -6.59,
+        "y1": 9.86,
+        "y3": 58.28
+      }
+    },
+    "top_gainers": [
+      {
+        "t": "XBI",
+        "d": "Biotech Small Cap",
+        "w1": 9.98
+      },
+      {
+        "t": "GDX",
+        "d": "Gold Miners",
+        "w1": 9.97
+      },
+      {
+        "t": "ITB",
+        "d": "Homebuilders",
+        "w1": 8.74
+      },
+      {
+        "t": "IBB",
+        "d": "Biotech Large Cap",
+        "w1": 7.8
+      },
+      {
+        "t": "XHB",
+        "d": "Housing",
+        "w1": 6.77
+      }
+    ],
+    "top_losers": [
+      {
+        "t": "BITO",
+        "d": "Bitcoin Futures",
+        "w1": -3.52
+      },
+      {
+        "t": "SMH",
+        "d": "Semiconductors",
+        "w1": -1.66
+      },
+      {
+        "t": "BLOK",
+        "d": "Blockchain",
+        "w1": -1.07
+      },
+      {
+        "t": "SLV",
+        "d": "Silver",
+        "w1": -0.61
+      },
+      {
+        "t": "XLK",
+        "d": "US Tech",
+        "w1": -0.34
+      }
+    ],
+    "momentum": {
+      "Consumers": {
+        "score": 95
+      },
+      "Healthcare": {
+        "score": 93
+      },
+      "Real Estate": {
+        "score": 92
+      },
+      "Utilities": {
+        "score": 72
+      },
+      "Industrials": {
+        "score": 64
+      },
+      "Broad Market": {
+        "score": 61
+      },
+      "Financials": {
+        "score": 61
+      },
+      "Bonds": {
+        "score": 50
+      },
+      "Tech & Semiconductors": {
+        "score": 48
+      },
+      "International": {
+        "score": 47
+      },
+      "Commodities": {
+        "score": 46
+      },
+      "Energy": {
+        "score": 32
+      },
+      "Crypto": {
+        "score": 10
+      }
+    },
+    "country_momentum": {
+      "United States": {
+        "score": 95
+      },
+      "India": {
+        "score": 95
+      },
+      "Europe": {
+        "score": 82
+      },
+      "Other": {
+        "score": 81
+      },
+      "EM Africa & Middle East": {
+        "score": 80
+      },
+      "EM Latin America": {
+        "score": 61
+      },
+      "China": {
+        "score": 57
+      },
+      "EM Asia": {
+        "score": 10
+      }
+    },
+    "capital_flows": {
+      "inflow": [
+        {
+          "group": "Commodities",
+          "flow_score": 29
+        },
+        {
+          "group": "Tech & Semiconductors",
+          "flow_score": 26
+        },
+        {
+          "group": "Financials",
+          "flow_score": 26
+        }
+      ],
+      "outflow": []
+    },
+    "country_flows": {
+      "inflow": [
+        {
+          "group": "United States",
+          "flow_score": 25
+        },
+        {
+          "group": "EM Asia",
+          "flow_score": 22
+        },
+        {
+          "group": "EM Latin America",
+          "flow_score": 20
+        }
+      ],
+      "outflow": []
+    },
+    "rsi_extremes": {
+      "overbought": [
+        {
+          "t": "XLP",
+          "d": "Staples",
+          "rsi": 62.7
+        },
+        {
+          "t": "ITB",
+          "d": "Homebuilders",
+          "rsi": 61.6
+        },
+        {
+          "t": "IBB",
+          "d": "Biotech Large Cap",
+          "rsi": 58.4
+        },
+        {
+          "t": "XBI",
+          "d": "Biotech Small Cap",
+          "rsi": 58.2
+        },
+        {
+          "t": "XLU",
+          "d": "Utilities",
+          "rsi": 57.9
+        }
+      ],
+      "oversold": [
+        {
+          "t": "BITO",
+          "d": "Bitcoin Futures",
+          "rsi": 26.4
+        },
+        {
+          "t": "SLV",
+          "d": "Silver",
+          "rsi": 36.2
+        },
+        {
+          "t": "GLD",
+          "d": "Gold",
+          "rsi": 37.5
+        },
+        {
+          "t": "COPX",
+          "d": "Copper Miners",
+          "rsi": 37.8
+        },
+        {
+          "t": "REMX",
+          "d": "Rare Earth",
+          "rsi": 38.2
+        }
+      ]
+    },
+    "news_by_sector": {
+      "Broad Market": {
+        "count": 40,
+        "top": [
+          {
+            "hl": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+            "impact": "neutral",
+            "src": "Al Jazeera"
+          },
+          {
+            "hl": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
+            "impact": "bearish",
+            "src": "Al Jazeera"
+          }
+        ]
+      },
+      "International": {
+        "count": 36,
+        "top": [
+          {
+            "hl": "Putin unveils new nuclear submarine",
+            "impact": "bearish",
+            "src": "Al Jazeera"
+          },
+          {
+            "hl": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+            "impact": "neutral",
+            "src": "BBC World"
+          }
+        ]
+      },
+      "Tech & Semiconductors": {
+        "count": 12,
+        "top": [
+          {
+            "hl": "Musk says Google is interested in renting more computing capacity from SpaceX",
+            "impact": "bullish",
+            "src": "CNBC World"
+          },
+          {
+            "hl": "Wasted Wind and Solar Power Could Run Factories and Data Centers",
+            "impact": "neutral",
+            "src": "OilPrice"
+          }
+        ]
+      },
+      "Financials": {
+        "count": 13,
+        "top": [
+          {
+            "hl": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+            "impact": "neutral",
+            "src": "ECB"
+          },
+          {
+            "hl": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+            "impact": "neutral",
+            "src": "CNBC Finance"
+          }
+        ]
+      },
+      "Energy": {
+        "count": 33,
+        "top": [
+          {
+            "hl": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+            "impact": "neutral",
+            "src": "BBC World"
+          },
+          {
+            "hl": "Keynote speech by Executive Director KAMIYAMA at the IMF MCM-OAP Seminar in Tokyo (Digital Money and",
+            "impact": "neutral",
+            "src": "Bank of Japan"
+          }
+        ]
+      },
+      "Commodities": {
+        "count": 31,
+        "top": [
+          {
+            "hl": "Iraq Boosts Oil Exports to 3.6 Million Barrels per Day",
+            "impact": "neutral",
+            "src": "OilPrice"
+          },
+          {
+            "hl": "Trade, gold and culture: Russian envoy pushes for closer ties with Hong Kong",
+            "impact": "neutral",
+            "src": "SCMP"
+          }
+        ]
+      },
+      "Real Estate": {
+        "count": 5,
+        "top": [
+          {
+            "hl": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+            "impact": "neutral",
+            "src": "BBC World"
+          },
+          {
+            "hl": "OPEC+ Faces Growing Pressure As Iraq Pushes for Higher Quota",
+            "impact": "bearish",
+            "src": "OilPrice"
+          }
+        ]
+      },
+      "Industrials": {
+        "count": 23,
+        "top": [
+          {
+            "hl": "Tai Po fire: remembering the victims",
+            "impact": "neutral",
+            "src": "SCMP"
+          },
+          {
+            "hl": "Nvidia crea turbolenza nei mercati",
+            "impact": "bearish",
+            "src": "CNBC Finance"
+          }
+        ]
+      },
+      "Bonds": {
+        "count": 10,
+        "top": [
+          {
+            "hl": "Philip R. Lane: Climate change and monetary policy",
+            "impact": "neutral",
+            "src": "ECB"
+          },
+          {
+            "hl": "Decisioni ECB: impatto su mercato e obbligazioni",
+            "impact": "neutral",
+            "src": "ECB"
+          }
+        ]
+      },
+      "Consumers": {
+        "count": 4,
+        "top": [
+          {
+            "hl": "OpenAI contesta Apple per presunti segreti commerciali",
+            "impact": "bearish",
+            "src": "CNBC World"
+          },
+          {
+            "hl": "Prezzi giocattoli in aumento: consumatori riducono spese",
+            "impact": "bearish",
+            "src": "CNBC Economy"
+          }
+        ]
+      }
+    },
+    "rotation_signals": [
+      {
+        "signal": "rotazione verso tecnologia",
+        "source": "CNBC Finance"
+      },
+      {
+        "signal": "Tech & Semiconductors",
+        "source": "CNBC Finance"
+      },
+      {
+        "signal": "possibile rotazione verso ETF di mercato più ampio",
+        "source": "CNBC World"
+      },
+      {
+        "signal": "International",
+        "source": "CNBC World"
+      },
+      {
+        "signal": "rotazione verso settori a basso tasso di interesse",
+        "source": "CNBC Economy"
+      }
+    ],
+    "best_region": {
+      "name": "EM Latin America",
+      "w1": 5.28
+    },
+    "worst_region": {
+      "name": "EM Asia",
+      "w1": 1.49
+    },
+    "top_country_etfs": [
+      {
+        "t": "EWZ",
+        "d": "Brazil",
+        "w1": 12.23
+      },
+      {
+        "t": "UAE",
+        "d": "UAE",
+        "w1": 6.22
+      },
+      {
+        "t": "EZA",
+        "d": "South Africa",
+        "w1": 5.52
+      }
+    ],
+    "bot_country_etfs": [
+      {
+        "t": "TUR",
+        "d": "Turkey",
+        "w1": -2.78
+      },
+      {
+        "t": "VNM",
+        "d": "Vietnam",
+        "w1": -1.34
+      },
+      {
+        "t": "ENZL",
+        "d": "New Zealand",
+        "w1": -0.89
+      }
+    ],
+    "risk": {
+      "realized_vol": 31.6,
+      "pct_overbought": 1,
+      "pct_oversold": 1,
+      "risk_score": 100,
+      "worst_drawdowns_3m": [
+        {
+          "t": "REMX",
+          "dd": -45.7
+        },
+        {
+          "t": "URA",
+          "dd": -43.6
+        },
+        {
+          "t": "COPX",
+          "dd": -40.9
+        },
+        {
+          "t": "SLV",
+          "dd": -39.3
+        },
+        {
+          "t": "BLOK",
+          "dd": -37.4
+        }
+      ]
+    }
+  },
+  "ai_commentary_html": "<h3>Regime di Mercato &amp; Breadth</h3>\n<p>Il mercato mostra un <span class=\"sig-up\">regime risk‑on moderato</span> con SPY +1.74% e QQQ +0.92% su una settimana. L'ampiezza è quasi equilibrata (12 out of 13 advancing), segnale di <span class=\"sig-up\">bassa pressione di vendita</span>. La forza relativa di SPY supera QQQ, indicando una preferenza per titoli più difensivi e a larga capitalizzazione rispetto al tech puro.</p>\n\n<h3>Rotazione Settoriale &amp; Geografica</h3>\n<p>Il momentum settoriale evidenzia <span class=\"sig-up\">Healthcare</span> (+6.34% settimanale) e <span class=\"sig-up\">Real Estate</span> (+5.35%) come leader, sostenuti da flussi di capitale verso <strong>Commodities</strong> (flow_score 29) e <strong>Tech &amp; Semiconductors</strong> (26). I settori in perdita sono <span class=\"sig-dn\">Crypto</span> (-2.30%) e <span class=\"sig-dn\">Energy</span> (+1.09% ma con trend mensile -12.23%). Geograficamente, l’<strong>EM Latin America</strong> registra il miglior rendimento settimanale (+5.28%) mentre <strong>EM Asia</strong> è il più debole (+1.49%). Gli influssi di capitale verso gli Stati Uniti (+25) e EM Asia (+22) suggeriscono una rotazione verso mercati emergenti più resilienti.</p>\n\n<h3>Movimenti Anticipatori &amp; Correlazioni</h3>\n<ul>\n<li>Lead: <span class=\"sig-up\">Healthcare</span> sta guidando il mercato globale, con un momentum score 93 e performance YTD +27.75%.</li>\n<li>Lag: <span class=\"sig-dn\">Tech &amp; Semiconductors</span> mostra divergenza negativa – performance mensile -14.35% nonostante flussi di capitale in ingresso.</li>\n<li>Divergenza: <strong>Commodities</strong> (GDX +9.97%) è in forte rialzo mentre l’indice energetico è in forte calo, indicando una rotazione verso metalli preziosi rispetto al petrolio.</li>\n</ul>\n\n<h3>Impatto News &amp; Catalizzatori</h3>\n<p>Le notizie più influenti includono:</p>\n<ul>\n<li><span class=\"sig-up\">Tech &amp; Semiconductors</span>: Musk segnala interesse di Google per capacità di calcolo SpaceX – <span class=\"sig-up\">catalizzatore bullish</span> potenziale per AI e data center.</li>\n<li><span class=\"sig-dn\">Energy</span>: Tensioni geopolitiche (Iran, Ucraina) mantengono un contesto neutro‑bearish, limitando il rally del petrolio.</li>\n<li><span class=\"sig-dn\">Consumers</span>: Contenzioso OpenAI‑Apple e aumento prezzi giocattoli – <span class=\"sig-dn\">segnale bearish</span> per la spesa discrezionale.</li>\n<li><span class=\"sig-up\">Healthcare</span>: Nessuna notizia negativa; la crescita dei biotech (XBI +9.98%) è sostenuta da dati di trial positivi non citati ma impliciti.</li>\n</ul>\n\n<h3>Idee di Investimento</h3>\n<ul>\n<li><strong>Long XBI (iShares Nasdaq Biotechnology ETF)</strong> – timeframe medio (3‑6 mesi). <span class=\"sig-up\">Convinzione alta</span>. Rischio: volatilità biotech e possibili ritardi regolatori.</li>\n<li><strong>Long EWZ (iShares MSCI Brazil ETF)</strong> – breve‑medio (1‑3 mesi). <span class=\"sig-up\">Convinzione media</span>. Rischio: volatilità politica brasiliana.</li>\n<li><strong>Short BITO (ProShares Bitcoin Strategy ETF)</strong> – breve (2‑4 settimane). <span class=\"sig-up\">Convinzione alta</span>. Rischio: rally improvviso di crypto.</li>\n<li><strong>Long GDX (VanEck Gold Miners ETF)</strong> – medio (4‑6 mesi). <span class=\"sig-up\">Convinzione media</span>. Rischio: rialzo del dollaro o tassi reali.</li>\n<li><strong>Underweight XLK (Technology Select Sector SPDR)</strong> – breve (1‑2 mesi). <span class=\"sig-dn\">Convinzione media</span>. Rischio: eventuale sorpresa positiva da earnings AI.</li>\n</ul>",
+  "counts": {
+    "etfs": 104,
+    "sectors": 13,
+    "regions": 8
+  },
+  "spy_weekly": [
+    769.64,
+    778.57,
+    763.25,
+    759.97,
+    755.72,
+    735.29,
+    754.37,
+    689.81,
+    728.32
+  ]
+}

@@ -1,42 +1,42 @@
 {
-  "date": "November 21, 2026",
-  "week": "2026-W47",
+  "date": "November 28, 2026",
+  "week": "2026-W48",
   "ideas": [
     {
-      "ticker": "TLT",
-      "price": 81.45,
-      "direction": "long",
-      "desc": "20Y+ Treasury"
-    },
-    {
-      "ticker": "COPX",
-      "price": 56.33,
-      "direction": "long",
-      "desc": "Copper Miners"
-    },
-    {
-      "ticker": "LQD",
-      "price": 103.69,
-      "direction": "long",
-      "desc": "Investment Grade"
-    },
-    {
-      "ticker": "SPY",
-      "price": 689.81,
-      "direction": "long",
-      "desc": "S&P 500"
-    },
-    {
       "ticker": "QQQ",
-      "price": 608.45,
+      "price": 650.99,
       "direction": "long",
       "desc": "Nasdaq 100"
     },
     {
-      "ticker": "SMH",
-      "price": 400.06,
+      "ticker": "BITO",
+      "price": 15.9,
       "direction": "long",
-      "desc": "Semiconductors"
+      "desc": "Bitcoin Futures"
+    },
+    {
+      "ticker": "GDX",
+      "price": 79.18,
+      "direction": "long",
+      "desc": "Gold Miners"
+    },
+    {
+      "ticker": "XLK",
+      "price": 160.15,
+      "direction": "long",
+      "desc": "US Tech"
+    },
+    {
+      "ticker": "SPY",
+      "price": 728.32,
+      "direction": "long",
+      "desc": "S&P 500"
+    },
+    {
+      "ticker": "XBI",
+      "price": 158.5,
+      "direction": "long",
+      "desc": "Biotech Small Cap"
     }
   ]
 }

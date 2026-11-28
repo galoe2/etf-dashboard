@@ -1,130 +1,130 @@
 {
-  "week": "2026-W47",
-  "updated": "2026-11-21",
-  "comment": "Settimana a -8,6% per SPY, 1/13 settori positivi: in testa obbligazioni (+0,9%), in coda cripto (-15,6%). Flussi in ingresso: obbligazioni.",
+  "week": "2026-W48",
+  "updated": "2026-11-28",
+  "comment": "Settimana a +1,7% per SPY, 12/13 settori positivi: in testa sanità (+6,3%), in coda cripto (-2,3%). Flussi in ingresso: materie prime, tecnologia e semiconduttori.",
   "overview": {
-    "spy_1w": -8.56,
-    "qqq_1w": -10.51,
-    "breadth": "1/13",
-    "realized_vol": 25.6,
+    "spy_1w": 1.74,
+    "qqq_1w": 0.92,
+    "breadth": "12/13",
+    "realized_vol": 31.6,
     "risk_score": 100
   },
   "gainers": [
     {
-      "t": "TLT",
-      "d": "20Y+ Treasury",
-      "w1": 2.61
-    },
-    {
-      "t": "LQD",
-      "d": "Investment Grade",
-      "w1": 0.86
-    },
-    {
-      "t": "HACK",
-      "d": "Cybersecurity",
-      "w1": -0.45
-    },
-    {
-      "t": "HYG",
-      "d": "High Yield",
-      "w1": -0.79
-    },
-    {
-      "t": "XLP",
-      "d": "Staples",
-      "w1": -2.05
-    }
-  ],
-  "losers": [
-    {
-      "t": "COPX",
-      "d": "Copper Miners",
-      "w1": -18.63
-    },
-    {
-      "t": "TAN",
-      "d": "Solar",
-      "w1": -18.44
-    },
-    {
-      "t": "SMH",
-      "d": "Semiconductors",
-      "w1": -17.81
+      "t": "XBI",
+      "d": "Biotech Small Cap",
+      "w1": 9.98
     },
     {
       "t": "GDX",
       "d": "Gold Miners",
-      "w1": -16.22
-    },
-    {
-      "t": "SLV",
-      "d": "Silver",
-      "w1": -16.22
-    }
-  ],
-  "overbought": [
-    {
-      "t": "TLT",
-      "d": "20Y+ Treasury",
-      "rsi": 58.9
-    },
-    {
-      "t": "XLP",
-      "d": "Staples",
-      "rsi": 54.8
-    },
-    {
-      "t": "LQD",
-      "d": "Investment Grade",
-      "rsi": 53.7
+      "w1": 9.97
     },
     {
       "t": "ITB",
       "d": "Homebuilders",
-      "rsi": 47.0
+      "w1": 8.74
+    },
+    {
+      "t": "IBB",
+      "d": "Biotech Large Cap",
+      "w1": 7.8
+    },
+    {
+      "t": "XHB",
+      "d": "Housing",
+      "w1": 6.77
+    }
+  ],
+  "losers": [
+    {
+      "t": "BITO",
+      "d": "Bitcoin Futures",
+      "w1": -3.52
+    },
+    {
+      "t": "SMH",
+      "d": "Semiconductors",
+      "w1": -1.66
+    },
+    {
+      "t": "BLOK",
+      "d": "Blockchain",
+      "w1": -1.07
+    },
+    {
+      "t": "SLV",
+      "d": "Silver",
+      "w1": -0.61
+    },
+    {
+      "t": "XLK",
+      "d": "US Tech",
+      "w1": -0.34
+    }
+  ],
+  "overbought": [
+    {
+      "t": "XLP",
+      "d": "Staples",
+      "rsi": 62.7
+    },
+    {
+      "t": "ITB",
+      "d": "Homebuilders",
+      "rsi": 61.6
+    },
+    {
+      "t": "IBB",
+      "d": "Biotech Large Cap",
+      "rsi": 58.4
+    },
+    {
+      "t": "XBI",
+      "d": "Biotech Small Cap",
+      "rsi": 58.2
     },
     {
       "t": "XLU",
       "d": "Utilities",
-      "rsi": 46.1
+      "rsi": 57.9
     }
   ],
   "oversold": [
     {
       "t": "BITO",
       "d": "Bitcoin Futures",
-      "rsi": 17.6
+      "rsi": 26.4
     },
     {
       "t": "SLV",
       "d": "Silver",
-      "rsi": 20.4
+      "rsi": 36.2
     },
     {
-      "t": "IDRV",
-      "d": "Self-Driving",
-      "rsi": 21.8
+      "t": "GLD",
+      "d": "Gold",
+      "rsi": 37.5
     },
     {
       "t": "COPX",
       "d": "Copper Miners",
-      "rsi": 22.3
+      "rsi": 37.8
     },
     {
-      "t": "DRIV",
-      "d": "EV & Auto",
-      "rsi": 22.9
+      "t": "REMX",
+      "d": "Rare Earth",
+      "rsi": 38.2
     }
   ],
   "pipeline": {
-    "week": "2026-W47",
-    "etfs": 105,
+    "week": "2026-W48",
+    "etfs": 104,
     "sectors": 13,
     "regions": 8,
-    "regime": "RISK-OFF",
+    "regime": "RISK-ON",
     "risk_score": 100,
-    "report": "/reports/ETF_Report_2026-W47.html"
+    "report": "/reports/ETF_Report_2026-W48.html"
   },
-  "spy_spark": "2.0,3.1 9.5,3.4 17.0,2.0 24.5,4.4 32.0,4.9 39.5,5.6 47.0,8.8 54.5,5.8 62.0,16.0"
+  "spy_spark": "2.0,3.4 9.5,2.0 17.0,4.4 24.5,4.9 32.0,5.6 39.5,8.8 47.0,5.8 54.5,16.0 62.0,9.9"
 }
