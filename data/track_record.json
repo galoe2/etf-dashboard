@@ -1,42 +1,42 @@
 {
-  "date": "November 28, 2026",
-  "week": "2026-W48",
+  "date": "December 05, 2026",
+  "week": "2026-W49",
   "ideas": [
     {
+      "ticker": "IBB",
+      "price": 228.32,
+      "direction": "long",
+      "desc": "Biotech Large Cap"
+    },
+    {
+      "ticker": "XLE",
+      "price": 62.91,
+      "direction": "long",
+      "desc": "Oil & Gas"
+    },
+    {
       "ticker": "QQQ",
-      "price": 650.99,
+      "price": 654.41,
       "direction": "long",
       "desc": "Nasdaq 100"
     },
     {
+      "ticker": "HACK",
+      "price": 143.26,
+      "direction": "long",
+      "desc": "Cybersecurity"
+    },
+    {
       "ticker": "BITO",
-      "price": 15.9,
+      "price": 12.92,
       "direction": "long",
       "desc": "Bitcoin Futures"
     },
     {
-      "ticker": "GDX",
-      "price": 79.18,
-      "direction": "long",
-      "desc": "Gold Miners"
-    },
-    {
-      "ticker": "XLK",
-      "price": 160.15,
-      "direction": "long",
-      "desc": "US Tech"
-    },
-    {
       "ticker": "SPY",
-      "price": 728.32,
+      "price": 728.08,
       "direction": "long",
       "desc": "S&P 500"
-    },
-    {
-      "ticker": "XBI",
-      "price": 158.5,
-      "direction": "long",
-      "desc": "Biotech Small Cap"
     }
   ]
 }

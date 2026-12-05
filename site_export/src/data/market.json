@@ -1,130 +1,130 @@
 {
-  "week": "2026-W48",
-  "updated": "2026-11-28",
-  "comment": "Settimana a +1,7% per SPY, 12/13 settori positivi: in testa sanità (+6,3%), in coda cripto (-2,3%). Flussi in ingresso: materie prime, tecnologia e semiconduttori.",
+  "week": "2026-W49",
+  "updated": "2026-12-05",
+  "comment": "Settimana a -0,0% per SPY, 7/13 settori positivi: in testa tecnologia e semiconduttori (+5,1%), in coda cripto (-10,4%). Flussi in ingresso: energia, sanità.",
   "overview": {
-    "spy_1w": 1.74,
-    "qqq_1w": 0.92,
-    "breadth": "12/13",
-    "realized_vol": 31.6,
+    "spy_1w": -0.03,
+    "qqq_1w": 0.53,
+    "breadth": "7/13",
+    "realized_vol": 31.1,
     "risk_score": 100
   },
   "gainers": [
     {
-      "t": "XBI",
-      "d": "Biotech Small Cap",
-      "w1": 9.98
+      "t": "HACK",
+      "d": "Cybersecurity",
+      "w1": 15.53
     },
     {
-      "t": "GDX",
-      "d": "Gold Miners",
-      "w1": 9.97
+      "t": "CIBR",
+      "d": "Cyber Defense",
+      "w1": 14.11
     },
     {
-      "t": "ITB",
-      "d": "Homebuilders",
-      "w1": 8.74
+      "t": "ARKG",
+      "d": "Genomics",
+      "w1": 8.54
     },
     {
-      "t": "IBB",
-      "d": "Biotech Large Cap",
-      "w1": 7.8
+      "t": "QCLN",
+      "d": "Clean Tech",
+      "w1": 6.41
     },
     {
-      "t": "XHB",
-      "d": "Housing",
-      "w1": 6.77
+      "t": "CLOU",
+      "d": "Cloud Software",
+      "w1": 6.14
     }
   ],
   "losers": [
     {
       "t": "BITO",
       "d": "Bitcoin Futures",
-      "w1": -3.52
+      "w1": -18.74
     },
     {
-      "t": "SMH",
-      "d": "Semiconductors",
-      "w1": -1.66
-    },
-    {
-      "t": "BLOK",
-      "d": "Blockchain",
-      "w1": -1.07
-    },
-    {
-      "t": "SLV",
-      "d": "Silver",
-      "w1": -0.61
-    },
-    {
-      "t": "XLK",
-      "d": "US Tech",
-      "w1": -0.34
-    }
-  ],
-  "overbought": [
-    {
-      "t": "XLP",
-      "d": "Staples",
-      "rsi": 62.7
+      "t": "KWEB",
+      "d": "China Internet",
+      "w1": -4.79
     },
     {
       "t": "ITB",
       "d": "Homebuilders",
-      "rsi": 61.6
+      "w1": -3.44
+    },
+    {
+      "t": "FINX",
+      "d": "Fintech",
+      "w1": -2.51
+    },
+    {
+      "t": "BLOK",
+      "d": "Blockchain",
+      "w1": -2.17
+    }
+  ],
+  "overbought": [
+    {
+      "t": "HACK",
+      "d": "Cybersecurity",
+      "rsi": 72.6
+    },
+    {
+      "t": "CIBR",
+      "d": "Cyber Defense",
+      "rsi": 70.0
     },
     {
       "t": "IBB",
       "d": "Biotech Large Cap",
-      "rsi": 58.4
+      "rsi": 65.3
     },
     {
       "t": "XBI",
       "d": "Biotech Small Cap",
-      "rsi": 58.2
+      "rsi": 63.9
     },
     {
       "t": "XLU",
       "d": "Utilities",
-      "rsi": 57.9
+      "rsi": 62.2
     }
   ],
   "oversold": [
     {
       "t": "BITO",
       "d": "Bitcoin Futures",
-      "rsi": 26.4
+      "rsi": 19.5
     },
     {
-      "t": "SLV",
-      "d": "Silver",
-      "rsi": 36.2
+      "t": "KWEB",
+      "d": "China Internet",
+      "rsi": 35.3
     },
     {
-      "t": "GLD",
-      "d": "Gold",
-      "rsi": 37.5
+      "t": "BLOK",
+      "d": "Blockchain",
+      "rsi": 38.3
     },
     {
-      "t": "COPX",
-      "d": "Copper Miners",
-      "rsi": 37.8
+      "t": "FINX",
+      "d": "Fintech",
+      "rsi": 40.4
     },
     {
-      "t": "REMX",
-      "d": "Rare Earth",
-      "rsi": 38.2
+      "t": "HYG",
+      "d": "High Yield",
+      "rsi": 40.6
     }
   ],
   "pipeline": {
-    "week": "2026-W48",
-    "etfs": 104,
+    "week": "2026-W49",
+    "etfs": 105,
     "sectors": 13,
     "regions": 8,
-    "regime": "RISK-ON",
+    "regime": "ROTATIONAL",
     "risk_score": 100,
-    "report": "/reports/ETF_Report_2026-W48.html"
+    "report": "/reports/ETF_Report_2026-W49.html"
   },
-  "spy_spark": "2.0,3.4 9.5,2.0 17.0,4.4 24.5,4.9 32.0,5.6 39.5,8.8 47.0,5.8 54.5,16.0 62.0,9.9"
+  "spy_spark": "2.0,2.0 9.5,4.4 17.0,4.9 24.5,5.6 32.0,8.8 39.5,5.8 47.0,16.0 54.5,9.9 62.0,10.0"
 }

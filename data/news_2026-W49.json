@@ -1,0 +1,1369 @@
+{
+  "generated": "2026-12-05T16:42:46.092669",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 34,
+      "top": [
+        {
+          "headline": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+          "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Warren Buffett made billions - here's what you can learn from his approach to money",
+          "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 36,
+      "top": [
+        {
+          "headline": "Five killed in explosion at Russian nuclear centre, officials say",
+          "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "What we know about deadly accident at Russian nuclear centre",
+          "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Cathay extends Middle East flight suspension to March 27 as war grinds on",
+          "summary": "Hong Kong’s flag carrier Cathay Pacific Airways will further suspend its passenger flights to the Middle East until March 27, 2027 as the war continues, while reviewing when to resume freighter services to Dubai and Riyadh.\nThe airline said on Friday that the extended suspension would run from the end of January 2027, following the outbreak of the US-Iran war on February 28 this year.\nCathay Cargo will continue to review when to resume freighter service to Dubai and Riyadh.\n“We will closely...",
+          "impact": "neutral",
+          "source": "SCMP",
+          "score": 10.0,
+          "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 8,
+      "top": [
+        {
+          "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+          "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.9,
+          "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Rischi catastrofici dell'IA: minaccia globale",
+          "summary": "Il timore di un uso militare e di attacchi critici all'infrastruttura può indebolire la fiducia nei settori tecnologici e nei mercati globali, spingendo gli investitori a ridurre l'esposizione in ETF di tecnologia e di mercato ampio.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Nvidia: chip usato da satellite iraniano per attacco",
+          "summary": "L’uso di chip Nvidia in un satellite iraniano solleva preoccupazioni di sicurezza e potenziali sanzioni, penalizzando gli ETF di semiconduttori e l’esposizione internazionale.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+          "etf_tickers": [
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Financials": {
+      "count": 16,
+      "top": [
+        {
+          "headline": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Philip R. Lane: Interview with Die Zeit",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Energy": {
+      "count": 29,
+      "top": [
+        {
+          "headline": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+          "summary": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of profit-taking and weakening Chinese demand have all joined forces, pushing ICE Brent down to $90 per barrel. The situation in the Middle East seems to be stuck on repeat, with Iran claiming 2-3 tanker attacks every day, only for Hormuz transits to continue…",
+          "impact": "bearish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+          "summary": "Iran’s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned back toward the Persian Gulf. If that sounds familiar, it should. Iran made almost exactly the same announcement on Tuesday. According to the IRGC Navy, two of Friday’s alleged mine strikes occurred north of Oman’s Khasab port, with the third near the Musandam Peninsula at the eastern end of the…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
+          "summary": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the foreign ministers of member states met in Brussels on December 2. US Secretary of State Marco Rubio, who also attended the meeting, warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict. \"The only thing worse than the war that currently exists is a war that spreads into other countries,\" Rubio told a press…",
+          "impact": "mixed",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 33,
+      "top": [
+        {
+          "headline": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
+          "summary": "Western countries and allies led by the UK and France are discussing plans for sanctions against tankers supplying fuels to Russia in a summit in Paris on Friday centered on combating the shadow fleet. About 40 countries of the so-called Coalition of the Willing are taking part in the summit, aimed at discussing plans to further hit the shadow fleets that help Russia export and receive oil supplies. In recent months, Russia has stepped up imports of fuels as its own refining capacity has been severely slashed by Ukrainian drone strikes on refineries.…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+          "summary": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday, January, WTI crude oil futures were trading at $84.35, up $1.27 or 1.53% for the week. The contract had traded as high as $88.09 and as low as $82.28. The market is still dealing with two supply stories. Tanker attacks have increased the risk of a disruption…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Warren Buffett buried in 'small ceremony,' according to the AP",
+          "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.8,
+          "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 2,
+      "top": [
+        {
+          "headline": "Regolamentazione FedNow: impatto sui pagamenti instant",
+          "summary": "La nuova regola facilita l’uso di intermediari per i pagamenti instant, potenzialmente migliorando l’efficienza del settore finanziario e rafforzando la liquidità nei mercati.",
+          "impact": "neutral",
+          "source": "Federal Reserve",
+          "score": 6.8,
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "etf_tickers": [
+            "SPY",
+            "XLF"
+          ]
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 23,
+      "top": [
+        {
+          "headline": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+          "summary": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
+          "impact": "neutral",
+          "source": "BIS",
+          "score": 9.9,
+          "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Huang troppo vicino alla Cina",
+          "summary": "La critica del Senatore Cramer mette in evidenza i rischi geopolitici per Nvidia, potenzialmente riducendo la fiducia degli investitori nei titoli di chip e nei fondi settoriali correlati.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Rivoluzione dei tassi in India: +50 bps",
+          "summary": "L’aumento dei tassi di 50 punti base rafforza la pressione sui mercati globali, con impatto negativo sui titoli di crescita e sui settori tecnologici. Gli ETF tecnologici come QQQ potrebbero subire una pressione al ribasso.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+          "etf_tickers": [
+            "QQQ"
+          ]
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 8,
+      "top": [
+        {
+          "headline": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "AI sell‑off minaccia crescita globale",
+          "summary": "La riduzione dei buffer economici e l’AI sell‑off potrebbero indebolire i mercati tecnologici e l’ampio mercato azionario, spingendo verso una fase di cautela.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+          "etf_tickers": [
+            "QQQ",
+            "SPY"
+          ]
+        },
+        {
+          "headline": "Crescita India 7,9% spinge al rialzo tassi",
+          "summary": "L’espansione economica indiana crea spazio per un rialzo dei tassi da parte della RBI, potenzialmente indebolendo i mercati azionari globali. Gli ETF di mercato ampio e internazionale potrebbero subire pressioni a breve termine.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+          "etf_tickers": [
+            "SPY",
+            "VTI"
+          ]
+        }
+      ]
+    },
+    "Crypto": {
+      "count": 3,
+      "top": [
+        {
+          "headline": "Gold sale, Bitcoin scende per timori di sicurezza",
+          "summary": "Il rialzo dell’oro e la caduta di Bitcoin indicano una rotazione verso asset più sicuri, con potenziale pressione sui fondi crypto e opportunità per i fondi di materie prime.",
+          "impact": "mixed",
+          "source": "CNBC Finance",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+          "etf_tickers": [
+            "GLD"
+          ]
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "segnale di uscita da settori tecnologici verso asset più sicuri",
+      "source": "CNBC World",
+      "score": 8.1
+    },
+    {
+      "signal": "Financials",
+      "source": "CNBC Economy",
+      "score": 8.1
+    },
+    {
+      "signal": "Crypto → Commodities",
+      "source": "CNBC Finance",
+      "score": 8.1
+    },
+    {
+      "signal": "International",
+      "source": "Al Jazeera",
+      "score": 8.1
+    },
+    {
+      "signal": "Financials",
+      "source": "Federal Reserve",
+      "score": 7.4
+    }
+  ],
+  "articles": [
+    {
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "date": "2026-12-04 08:15",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "date": "2026-12-02 17:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Philip R. Lane: Interview with Die Zeit",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "date": "2026-12-02 16:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "date": "2026-12-02 15:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB publishes new digital euro progress report",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+      "date": "2026-12-02 09:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "date": "2026-12-02 08:40",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Banker",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "date": "2026-12-01 08:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
+      "date": "2026-11-30 14:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Piero Cipollone: Interview with The Asian Banker",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
+      "date": "2026-11-30 10:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05 15:39",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05 08:54",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04 18:19",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04 14:19",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05 01:32",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Cathay extends Middle East flight suspension to March 27 as war grinds on",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Hong Kong’s flag carrier Cathay Pacific Airways will further suspend its passenger flights to the Middle East until March 27, 2027 as the war continues, while reviewing when to resume freighter services to Dubai and Riyadh.\nThe airline said on Friday that the extended suspension would run from the end of January 2027, following the outbreak of the US-Iran war on February 28 this year.\nCathay Cargo will continue to review when to resume freighter service to Dubai and Riyadh.\n“We will closely...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
+      "date": "2026-12-04 05:18",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Oil prices head for a $5 weekly loss as rising U.S. inventories and weakening Chinese demand outweigh persistent Middle East risks. Friday, December 04, 2026 Oil prices are set for a hefty $5 per barrel loss this week as rising US crude and product inventories, thin trading activity after weeks of profit-taking and weakening Chinese demand have all joined forces, pushing ICE Brent down to $90 per barrel. The situation in the Middle East seems to be stuck on repeat, with Iran claiming 2-3 tanker attacks every day, only for Hormuz transits to continue…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Tumble-as-Demand-Fears-Overshadow-Hormuz-Risks.html",
+      "date": "2026-12-04 16:44",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iran’s Revolutionary Guards claimed Friday that three oil tankers struck naval mines in the Strait of Hormuz overnight, causing explosions and fires that left the ships unable to continue their voyages. Two more tankers reportedly turned back toward the Persian Gulf. If that sounds familiar, it should. Iran made almost exactly the same announcement on Tuesday. According to the IRGC Navy, two of Friday’s alleged mine strikes occurred north of Oman’s Khasab port, with the third near the Musandam Peninsula at the eastern end of the…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+      "date": "2026-12-04 15:12",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "NATO Divided Over Shooting Down Russian Missiles Over Ukraine",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "NATO Secretary-General Mark Rutte said that there was \"no consensus\" within the military alliance on whether to shoot down Russian missiles heading toward the alliance in Ukrainian airspace, as the foreign ministers of member states met in Brussels on December 2. US Secretary of State Marco Rubio, who also attended the meeting, warned that Moscow's all-out war against Ukraine risked drawing other countries into a wider conflict. \"The only thing worse than the war that currently exists is a war that spreads into other countries,\" Rubio told a press…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Geopolitics/Europe/NATO-Divided-Over-Shooting-Down-Russian-Missiles-Over-Ukraine.html",
+      "date": "2026-12-04 15:00",
+      "score": 10.0,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Europe Targets Fuel Supply to Russia in Meeting on Shadow Fleet Deterrence",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Western countries and allies led by the UK and France are discussing plans for sanctions against tankers supplying fuels to Russia in a summit in Paris on Friday centered on combating the shadow fleet. About 40 countries of the so-called Coalition of the Willing are taking part in the summit, aimed at discussing plans to further hit the shadow fleets that help Russia export and receive oil supplies. In recent months, Russia has stepped up imports of fuels as its own refining capacity has been severely slashed by Ukrainian drone strikes on refineries.…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Targets-Fuel-Supply-to-Russia-in-Meeting-on-Shadow-Fleet-Deterrence.html",
+      "date": "2026-12-04 14:30",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Oil Markets Torn Between Tanker Attacks and Record U.S. Production",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "January WTI crude oil futures are higher for the week, but the market has given back much of its early gain. Reports of tanker attacks near the Strait of Hormuz brought buyers back, while rising U.S. inventories and record production gave sellers a reason to press on Thursday. At 23:44 GMT Thursday, January, WTI crude oil futures were trading at $84.35, up $1.27 or 1.53% for the week. The contract had traded as high as $88.09 and as low as $82.28. The market is still dealing with two supply stories. Tanker attacks have increased the risk of a disruption…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html",
+      "date": "2026-12-04 12:30",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "date": "2026-12-04 16:50",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Industrials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
+      "source": "BIS",
+      "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "date": "2026-12-03 00:00",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Crypto",
+        "Financials",
+        "Industrials"
+      ],
+      "primary_sector": "Crypto",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+      "date": "2026-12-05 13:40",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "How to invest your retirement account like Warren Buffett",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "These three principles don’t have much to do with stock picking or market timing.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "date": "2026-12-05 13:14",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Trump said the pair discussed the economy and the labor market.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "date": "2026-12-04 13:25",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+      "headline_it": "Rischi catastrofici dell'IA: minaccia globale",
+      "summary_it": "Il timore di un uso militare e di attacchi critici all'infrastruttura può indebolire la fiducia nei settori tecnologici e nei mercati globali, spingendo gli investitori a ridurre l'esposizione in ETF di tecnologia e di mercato ampio.",
+      "summary_en": "AI may be used to develop chemical, biological or autonomous weapons, attacks on critical infrastructure and cryptography that underpins the economy, she said.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/05/british-spy-chief-warns-of-ai-catastrophic-risks-cyber-disruption.html",
+      "date": "2026-12-05 14:45",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+      "headline_it": "Nvidia: chip usato da satellite iraniano per attacco",
+      "summary_it": "L’uso di chip Nvidia in un satellite iraniano solleva preoccupazioni di sicurezza e potenziali sanzioni, penalizzando gli ETF di semiconduttori e l’esposizione internazionale.",
+      "summary_en": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "date": "2026-12-03 18:01",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SMH"
+      ],
+      "rotation": "segnale di uscita da settori tecnologici verso asset più sicuri"
+    },
+    {
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "headline_it": "TSMC investe 100 miliardi in Arizona",
+      "summary_it": "L’espansione di TSMC rafforza la posizione del settore chip, favorendo gli ETF tecnologici e il mercato azionario generale.",
+      "summary_en": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "date": "2026-12-04 22:03",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+      "headline_it": "AI sell‑off minaccia crescita globale",
+      "summary_it": "La riduzione dei buffer economici e l’AI sell‑off potrebbero indebolire i mercati tecnologici e l’ampio mercato azionario, spingendo verso una fase di cautela.",
+      "summary_en": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "date": "2026-12-04 13:57",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SPY"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+      "headline_it": "Huang troppo vicino alla Cina",
+      "summary_it": "La critica del Senatore Cramer mette in evidenza i rischi geopolitici per Nvidia, potenzialmente riducendo la fiducia degli investitori nei titoli di chip e nei fondi settoriali correlati.",
+      "summary_en": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "date": "2026-12-04 13:39",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "headline_it": "Rivoluzione dei tassi in India: +50 bps",
+      "summary_it": "L’aumento dei tassi di 50 punti base rafforza la pressione sui mercati globali, con impatto negativo sui titoli di crescita e sui settori tecnologici. Gli ETF tecnologici come QQQ potrebbero subire una pressione al ribasso.",
+      "summary_en": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "date": "2026-12-04 06:03",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+      "headline_it": "Crescita India 7,9% spinge al rialzo tassi",
+      "summary_it": "L’espansione economica indiana crea spazio per un rialzo dei tassi da parte della RBI, potenzialmente indebolendo i mercati azionari globali. Gli ETF di mercato ampio e internazionale potrebbero subire pressioni a breve termine.",
+      "summary_en": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "date": "2026-11-30 11:06",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "Financials"
+    },
+    {
+      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "headline_it": "Gold sale, Bitcoin scende per timori di sicurezza",
+      "summary_it": "Il rialzo dell’oro e la caduta di Bitcoin indicano una rotazione verso asset più sicuri, con potenziale pressione sui fondi crypto e opportunità per i fondi di materie prime.",
+      "summary_en": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "date": "2026-12-03 20:04",
+      "score": 8.1,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "GLD"
+      ],
+      "rotation": "Crypto → Commodities"
+    },
+    {
+      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "headline_it": "Nvidia CEO evidenzia competizione AI oltre i chip",
+      "summary_it": "Il ritorno di Jensen Huang sottolinea che la corsa AI USA-Cina dipende anche dal talento tecnologico, non solo dai semiconduttori, rafforzando la pressione sui titoli di settore.",
+      "summary_en": "Jensen Huang's return as Nvidia CEO demonstrates that the U.S.-China artificial intelligence race is not just about semiconductors, but tech talent too.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
+      "date": "2026-12-02 13:21",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
+      "headline_it": "Iran minaccia basi USA, rischio geopolitico globale",
+      "summary_it": "L’affermazione del ministro iraniano aumenta l’incertezza geopolitica, potenzialmente spingendo gli investitori verso asset più sicuri e riducendo l’attrattiva di ETF a esposizione globale.",
+      "summary_en": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
+      "date": "2026-12-05 15:33",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "EFA",
+        "QQQ"
+      ],
+      "rotation": "International"
+    },
+    {
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "headline_it": "Approvazione Fed per First Bancorp",
+      "summary_it": "L’approvazione della Fed rafforza la posizione di First Bancorp, potenzialmente spingendo gli ETF del settore finanziario verso rialzi.",
+      "summary_en": "Federal Reserve Board announces approval of application by First Bancorp",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "date": "2026-12-04 21:30",
+      "score": 7.4,
+      "impact": "bullish",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [
+        "XLF"
+      ],
+      "rotation": "Financials"
+    },
+    {
+      "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
+      "headline_it": "Missile intercettato in Arabia Saudita",
+      "summary_it": "L’intervento militare ha aumentato l’incertezza geopolitica, spingendo i mercati verso una maggiore volatilità e potenzialmente favorendo ETF internazionali di sicurezza.",
+      "summary_en": "Saudi Arabia's civil defense issued an alert warning of potential danger in the area, followed shortly by a second message saying the danger had passed.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/05/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-houthis.html",
+      "date": "2026-12-05 14:09",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "International"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "headline_it": "Inflazione eurozona diminuisce, tassi ancora in vista",
+      "summary_it": "La riduzione dell’inflazione in zona euro potrebbe alleviare la pressione sui mercati, favorendo una leggera ripresa dei titoli azionari.",
+      "summary_en": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "date": "2026-12-01 11:23",
+      "score": 7.4,
+      "impact": "bullish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": "Energy"
+    },
+    {
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "headline_it": "Inflazione core in Giappone potrebbe superare il 3% nel 2027",
+      "summary_it": "L’aumento previsto dell’inflazione core spinge le aspettative di rialzo dei tassi, pressando sui mercati azionari globali.",
+      "summary_en": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "date": "2026-11-30 06:43",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
+      "headline_it": "Instabilità politica in Libano minaccia i mercati",
+      "summary_it": "La possibile sconfitta di Hezbollah potrebbe intensificare la volatilità del mercato globale, penalizzando gli ETF a esposizione geografica e settoriale.",
+      "summary_en": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+      "date": "2026-12-05 10:42",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "headline_it": "Regolamentazione FedNow: impatto sui pagamenti instant",
+      "summary_it": "La nuova regola facilita l’uso di intermediari per i pagamenti instant, potenzialmente migliorando l’efficienza del settore finanziario e rafforzando la liquidità nei mercati.",
+      "summary_en": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "date": "2026-12-01 21:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials",
+        "Industrials",
+        "Real Estate"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "XLF"
+      ],
+      "rotation": "Financials"
+    },
+    {
+      "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+      "headline_it": "Inflazione: aspettative delle famiglie in evoluzione",
+      "summary_it": "Il documento analizza come le aspettative di inflazione delle famiglie influenzino i mercati, con potenziali ripercussioni sui titoli di indice e sui settori sensibili all’inflazione.",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "date": "2026-12-04 07:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+      "headline_it": "Modi approva ridisegno mappe elettorali in India",
+      "summary_it": "La riforma delle mappe elettorali potrebbe influenzare la stabilità politica e i mercati indiani, con potenziali effetti sui titoli di settore e sul mercato globale.",
+      "summary_en": "Modi says delimitation bills will ensure \"greater say for women in the decision-making process\" and \"ensure a greater canvas for fulfilling the aspirations of a rising India.\"",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/03/india-modi-democracy-parliament-expansion.html",
+      "date": "2026-12-03 10:51",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "headline_it": "Il futuro di Berkshire Hathaway dopo Buffett",
+      "summary_it": "La morte di Buffett solleva incertezza sulla gestione di Berkshire, con potenziali ripercussioni sul mercato azionario generale.",
+      "summary_en": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "date": "2026-12-05 13:24",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
+      "headline_it": "Iran afferma fallimento obiettivi USA, propone soluzione negoziata",
+      "summary_it": "La tensione geopolitica può influenzare i mercati globali, con potenziali effetti sui fondi che investono in mercati emergenti e in settori sensibili alla stabilità regionale.",
+      "summary_en": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
+      "date": "2026-12-05 15:20",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "headline_it": "Attacco Houthi porta incertezza al mercato",
+      "summary_it": "L’attacco ai porti sauditi aumenta l’incertezza geopolitica, potenzialmente spingendo i mercati verso una maggiore volatilità.",
+      "summary_en": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "date": "2026-12-05 12:31",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "headline_it": "U.S. F-16 crolla vicino a Hormuz",
+      "summary_it": "Incidente militare che aumenta l’incertezza geopolitica nella regione del Golfo, con potenziali ripercussioni sui mercati energetici e di sicurezza.",
+      "summary_en": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "date": "2026-12-05 11:29",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "headline_it": "Nuovo quadro di governance economica dell'UE per la prossima decade",
+      "summary_it": "L'articolo analizza il ruolo delle istituzioni fiscali indipendenti nell'evoluzione del quadro di governance economica dell'Unione Europea, con implicazioni per i mercati europei e le politiche fiscali. Potrebbe influenzare la percezione degli investitori sulla stabilità macroeconomica dell'UE.",
+      "summary_en": "",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "date": "2026-12-04 13:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Stopping war in Trump’s age of hard power | Episode 3",
+      "headline_it": "La guerra di Trump: negoziazioni in crisi",
+      "summary_it": "Il dibattito sulla guerra a droni e le potenze emergenti potrebbe influenzare i mercati globali, ma l'effetto immediato sugli ETF è limitato.",
+      "summary_en": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "date": "2026-12-05 10:39",
+      "score": 6.1,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+      "headline_it": "Pilota F-16 salvato vicino all'Oman",
+      "summary_it": "Incidente militare di basso impatto per i mercati ETF.",
+      "summary_en": "Centcom said the F-16 pilot was rescued following an emergency ejection near the coast of Oman, adding that the incident was under investigation.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
+      "date": "2026-12-05 08:21",
+      "score": 4.8,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    }
+  ]
+}
