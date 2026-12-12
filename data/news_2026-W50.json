@@ -1,0 +1,1405 @@
+{
+  "generated": "2026-12-12T23:30:10.950294",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 42,
+      "top": [
+        {
+          "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+          "summary": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2026 or 2027, but this year we are fairly certain that it already peaked in 2025,” Wang Pei, deputy general manager at Sinopec’s Economics & Development Research Institute, said, as carried by Reuters. China’s oil consumption…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+          "summary": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery. Geopolitics has been a bullish factor for oil prices for most of 2026, yet this week’s political developments were overwhelmingly bearish. The ouster of Israeli prime minister Benjamin Netanyahu has lowered risks of resuming kinetic warfare in the Gulf, whilst the US House of Representatives’ passing of a bill seeking to end the US-Iran war could further restrict the White House’s…",
+          "impact": "mixed",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 35,
+      "top": [
+        {
+          "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+          "summary": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies linked to former Ukrainian lawmaker Viktor Baranskyi (now holding Russian citizenship), who moved hundreds of millions of dollars’ worth of Iranian oil. - Ship-tracking companies have reported zero Iranian crude exports since…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 9,
+      "top": [
+        {
+          "headline": "Hong Kong education chief warns of ‘algorithmic anxiety’ amid AI pressures on youth",
+          "summary": "Hong Kong’s education chief has urged schools to combat “algorithmic anxiety” and to safeguard unstructured time for teacher-student relationships, warning that artificial intelligence (AI) and digital technology are placing new psychological pressures on young people.\nSecretary for Education Christine Choi Yuk-lin said at the fifth annual Principals’ Forum on Thursday that digital technology was now embedded in almost every aspect of school life.\nWhile AI opened doors to creativity and...",
+          "impact": "bearish",
+          "source": "SCMP",
+          "score": 10.0,
+          "link": "https://www.scmp.com/news/hong-kong/education/article/3377563/hong-kong-education-chief-warns-algorithmic-anxiety-amid-ai-pressures-youth",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+          "summary": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the city’s critical infrastructure, including the banking sector, amid a recent surge in AI-powered cyberattacks on local organisations.\nSecretary for Innovation, Technology and Industries Sun Dong also called on institutions to shut down unnecessary public-facing services to reduce their exposure to cybersecurity risks.\n“Right now, the overall situation is that the attacking...",
+          "impact": "bullish",
+          "source": "SCMP",
+          "score": 10.0,
+          "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+          "summary": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
+          "impact": "mixed",
+          "source": "CNBC World",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Financials": {
+      "count": 15,
+      "top": [
+        {
+          "headline": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+          "summary": "",
+          "impact": "neutral",
+          "source": "Bank of Japan",
+          "score": 9.6,
+          "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+          "summary": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Aumento dei tassi da parte della Fed",
+          "summary": "La decisione di aumentare i tassi di 25 punti base rafforza la pressione sui mercati azionari, con particolare impatto sui settori a reddito fisso e sulle azioni di crescita. Gli ETF di mercato ampio subiranno una pressione al ribasso a breve termine.",
+          "impact": "bearish",
+          "source": "CNBC Finance",
+          "score": 8.7,
+          "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+          "etf_tickers": [
+            "QQQ",
+            "SPY",
+            "VTI"
+          ]
+        }
+      ]
+    },
+    "Energy": {
+      "count": 32,
+      "top": [
+        {
+          "headline": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War",
+          "summary": "Russian forces have made significant advances on the battlefield in southern Ukraine, judging by a military map presented to President Vladimir Putin by Russia's top military commander. Most of the victories, however, appear to exist only on paper. As Russia's full-scale invasion of Ukraine approaches its fifth anniversary, the war is widely regarded as having reached an effective stalemate, with both Moscow and Kyiv making limited territorial gains along the front line -- at the cost of staggering casualties. Yet General Valery Gerasimov, the…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Hong Kong urged to speed up quantum-safe encryption after string of cyberattacks",
+          "summary": "Hong Kong businesses and organisations should speed up the upgrade of their data encryption and transfer systems to post-quantum cryptography (PQC), a scholar has said, after a string of major cyberattacks across the city.\nHui Kai-lung, associate provost and Elman Family Professor of Business at Hong Kong University of Science and Technology, warned of a “harvest now, decrypt later” strategy. In such attacks, hackers steal encrypted data today and crack it once quantum computers mature.\n“Our...",
+          "impact": "bullish",
+          "source": "SCMP",
+          "score": 9.9,
+          "link": "https://www.scmp.com/news/hong-kong/society/article/3377679/hong-kong-urged-speed-quantum-safe-encryption-after-string-cyberattacks",
+          "etf_tickers": []
+        },
+        {
+          "headline": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+          "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+          "impact": "mixed",
+          "source": "CNBC World",
+          "score": 9.8,
+          "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 33,
+      "top": [
+        {
+          "headline": "Iran shuts down schools, offices as energy shortage bites",
+          "summary": "Authorities in Iran closed schools and government offices for the second time in a week.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 9.8,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+          "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.8,
+          "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+          "summary": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.8,
+          "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 2,
+      "top": [
+        {
+          "headline": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+          "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+          "impact": "neutral",
+          "source": "MarketWatch",
+          "score": 9.6,
+          "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 22,
+      "top": [
+        {
+          "headline": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+          "summary": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Blocco navale USA contro l'Iran minaccia prezzi petroliferi",
+          "summary": "La possibile escalation militare riduce le previsioni di approvvigionamento petrolifero, facendo scendere i prezzi del greggio e indebolendo gli ETF energetici.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.7,
+          "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+          "etf_tickers": [
+            "XLE"
+          ]
+        },
+        {
+          "headline": "Fed alza tassi nonostante il mercato incertezza",
+          "summary": "L'aumento dei tassi da parte della Fed tende a indebolire i mercati azionari, con particolare impatto sui settori di crescita e tecnologici, mentre i titoli di stato potrebbero guadagnare terreno.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+          "etf_tickers": [
+            "SPY",
+            "VTI"
+          ]
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 17,
+      "top": [
+        {
+          "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "summary": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+          "impact": "neutral",
+          "source": "CNBC Economy",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+          "summary": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+          "impact": "bearish",
+          "source": "CNBC Economy",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+          "summary": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+          "impact": "mixed",
+          "source": "Al Jazeera",
+          "score": 9.6,
+          "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Crypto": {
+      "count": 2,
+      "top": [
+        {
+          "headline": "ECB avverte rischi AI e crittografia",
+          "summary": "L’ECB sottolinea i pericoli emergenti dell’IA e della crittografia, potenzialmente influenzando la stabilità finanziaria e la fiducia nei criptoasset.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 6.8,
+          "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Consumers": {
+      "count": 3,
+      "top": [
+        {
+          "headline": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+          "summary": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Morte di Jacky Liang: riflessioni sulla giustizia",
+          "summary": "La vicenda di Jacky Liang non ha impatto diretto sui mercati ETF, ma potrebbe influenzare l'immagine delle comunità urbane e la percezione sociale.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 4.8,
+          "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "vendere Energy, acquistare International",
+      "source": "CNBC World",
+      "score": 8.7
+    },
+    {
+      "signal": "spostamento verso obbligazioni difensive",
+      "source": "CNBC Finance",
+      "score": 8.7
+    },
+    {
+      "signal": "rotazione verso obbligazioni",
+      "source": "CNBC Economy",
+      "score": 8.1
+    },
+    {
+      "signal": "shift to bonds",
+      "source": "CNBC Economy",
+      "score": 8.1
+    },
+    {
+      "signal": "International",
+      "source": "Foreign Policy",
+      "score": 8.1
+    }
+  ],
+  "articles": [
+    {
+      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12 06:02",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11 16:43",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-10 22:12",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China Is Past Peak Oil Demand, Top Refiner Sinopec Says",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "An accelerated shift toward electric vehicles amid the spike in oil prices in the Iran war means China likely saw peak oil demand last year, according to the think tank of the biggest Chinese and Asian refiner by capacity, Sinopec. “Last year, we still thought China's oil consumption would peak in 2026 or 2027, but this year we are fairly certain that it already peaked in 2025,” Wang Pei, deputy general manager at Sinopec’s Economics & Development Research Institute, said, as carried by Reuters. China’s oil consumption…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Is-Past-Peak-Oil-Demand-Top-Refiner-Sinopec-Says.html",
+      "date": "2026-12-11 17:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "1. Iran’s Crude Export Network Comes Under Fresh US Attack - The US Treasury Department has tightened sanctions on Iranian crude oil exports, targeting an alleged network of shipping facilitators as part of Operation ‘Economic Outcast’. - This week’s sanctions involved 11 people and 21 companies linked to former Ukrainian lawmaker Viktor Baranskyi (now holding Russian citizenship), who moved hundreds of millions of dollars’ worth of Iranian oil. - Ship-tracking companies have reported zero Iranian crude exports since…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+      "date": "2026-12-11 16:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Brent fell 7% to $84 as political shifts turned bearish, while the IEA trimmed its 2027 surplus forecast and Dangote planned a 700,000 b/d Egypt refinery. Geopolitics has been a bullish factor for oil prices for most of 2026, yet this week’s political developments were overwhelmingly bearish. The ouster of Israeli prime minister Benjamin Netanyahu has lowered risks of resuming kinetic warfare in the Gulf, whilst the US House of Representatives’ passing of a bill seeking to end the US-Iran war could further restrict the White House’s…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Slide-7-as-Peace-Hopes-Outrun-Gulf-Risks.html",
+      "date": "2026-12-11 15:36",
+      "score": 10.0,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "5. Russia’s Military Maps Paint a Misleading Picture of the Ukraine War",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Russian forces have made significant advances on the battlefield in southern Ukraine, judging by a military map presented to President Vladimir Putin by Russia's top military commander. Most of the victories, however, appear to exist only on paper. As Russia's full-scale invasion of Ukraine approaches its fifth anniversary, the war is widely regarded as having reached an effective stalemate, with both Moscow and Kyiv making limited territorial gains along the front line -- at the cost of staggering casualties. Yet General Valery Gerasimov, the…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Geopolitics/Europe/5-Russias-Military-Maps-Paint-a-Misleading-Picture-of-the-Ukraine-War.html",
+      "date": "2026-12-11 15:00",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Hong Kong education chief warns of ‘algorithmic anxiety’ amid AI pressures on youth",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Hong Kong’s education chief has urged schools to combat “algorithmic anxiety” and to safeguard unstructured time for teacher-student relationships, warning that artificial intelligence (AI) and digital technology are placing new psychological pressures on young people.\nSecretary for Education Christine Choi Yuk-lin said at the fifth annual Principals’ Forum on Thursday that digital technology was now embedded in almost every aspect of school life.\nWhile AI opened doors to creativity and...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/education/article/3377563/hong-kong-education-chief-warns-algorithmic-anxiety-amid-ai-pressures-youth",
+      "date": "2026-12-10 07:25",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the city’s critical infrastructure, including the banking sector, amid a recent surge in AI-powered cyberattacks on local organisations.\nSecretary for Innovation, Technology and Industries Sun Dong also called on institutions to shut down unnecessary public-facing services to reduce their exposure to cybersecurity risks.\n“Right now, the overall situation is that the attacking...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+      "date": "2026-12-10 05:38",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "Industrials",
+        "International",
+        "Real Estate",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Hong Kong urged to speed up quantum-safe encryption after string of cyberattacks",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Hong Kong businesses and organisations should speed up the upgrade of their data encryption and transfer systems to post-quantum cryptography (PQC), a scholar has said, after a string of major cyberattacks across the city.\nHui Kai-lung, associate provost and Elman Family Professor of Business at Hong Kong University of Science and Technology, warned of a “harvest now, decrypt later” strategy. In such attacks, hackers steal encrypted data today and crack it once quantum computers mature.\n“Our...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/society/article/3377679/hong-kong-urged-speed-quantum-safe-encryption-after-string-cyberattacks",
+      "date": "2026-12-11 04:10",
+      "score": 9.9,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "date": "2026-12-12 18:00",
+      "score": 9.8,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "date": "2026-12-11 06:00",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+      "date": "2026-12-11 21:41",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran shuts down schools, offices as energy shortage bites",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Authorities in Iran closed schools and government offices for the second time in a week.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
+      "date": "2026-12-12 17:02",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "date": "2026-12-10 02:00",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "date": "2026-12-12 22:45",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Consumers",
+        "Real Estate"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "date": "2026-12-10 22:57",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "date": "2026-12-09 21:38",
+      "score": 9.6,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Nasdaq Composite rose on Friday as investors clawed back some losses following a sell-off in the previous session.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+      "date": "2026-12-11 21:20",
+      "score": 9.6,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "CNBC analysis finds a large concentration of Kalshi block trades involved sports contracts as institutions use the platform to hedge event-specific risks.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "date": "2026-12-12 16:28",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
+      "date": "2026-12-11 12:03",
+      "score": 9.6,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Gold is heading for its worst annual performance in over a decade, but market watchers say the precious metal's bruising sell-off may be nearing its limits.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
+      "date": "2026-12-10 19:04",
+      "score": 9.6,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Consumers",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "‘It is not getting better’: Poverty rises again in Milei’s Argentina",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Inflation has fallen, but poverty is increasing with less than a year until Argentine elections.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/economy/2026/12/12/it-is-not-getting-better-poverty-rises-again-in-mileis-argentina?traffic_source=rss",
+      "date": "2026-12-12 20:51",
+      "score": 9.6,
+      "impact": "mixed",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "date": "2026-12-11 19:52",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Battle of Hong Kong: how 18 days of fighting with Japan unfolded in 1941 – SCMP archive",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Eighty-five years ago on December 8, 1941, Imperial Japanese forces crossed the Shenzhen River and bombed Kai Tak airfield, plunging Hong Kong into World War II just hours after the attack on Pearl Harbour.\nOver 18 days, fighting swept from the New Territories across Victoria Harbour into Hong Kong Island, culminating in surrender on “Black Christmas” and nearly four years of occupation.\nIn this On This Day article, we chart the 18-day battle through SCMP’s wartime clippings and archive...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/article/3377273/battle-hong-kong-how-18-days-fighting-japan-unfolded-1941-scmp-archive",
+      "date": "2026-12-10 05:45",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve issues FOMC statement",
+      "headline_it": "Fed rilascia comunicato FOMC",
+      "summary_it": "Il comunicato della Fed può influenzare i mercati azionari e obbligazionari, generando volatilità nei fondi Broad Market.",
+      "summary_en": "Federal Reserve issues FOMC statement",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "date": "2026-12-09 19:00",
+      "score": 8.7,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "headline_it": "Blocco navale USA contro l'Iran minaccia prezzi petroliferi",
+      "summary_it": "La possibile escalation militare riduce le previsioni di approvvigionamento petrolifero, facendo scendere i prezzi del greggio e indebolendo gli ETF energetici.",
+      "summary_en": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "date": "2026-12-11 20:23",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "vendere Energy, acquistare International"
+    },
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "headline_it": "Aumento dei tassi da parte della Fed",
+      "summary_it": "La decisione di aumentare i tassi di 25 punti base rafforza la pressione sui mercati azionari, con particolare impatto sui settori a reddito fisso e sulle azioni di crescita. Gli ETF di mercato ampio subiranno una pressione al ribasso a breve termine.",
+      "summary_en": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "date": "2026-12-09 22:10",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SPY",
+        "VTI"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+      "headline_it": "Gundlach avverte peggioramento credito e tassi più alti",
+      "summary_it": "Il commento di Gundlach preannuncia un deterioramento del credito che potrebbe spingere gli ETF obbligazionari verso posizioni più difensive, mentre i fondi azionari potrebbero subire pressione a causa di tassi più elevati.",
+      "summary_en": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "date": "2026-12-09 22:31",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "spostamento verso obbligazioni difensive"
+    },
+    {
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "headline_it": "Fed alza tassi nonostante il mercato incertezza",
+      "summary_it": "L'aumento dei tassi da parte della Fed tende a indebolire i mercati azionari, con particolare impatto sui settori di crescita e tecnologici, mentre i titoli di stato potrebbero guadagnare terreno.",
+      "summary_en": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "date": "2026-12-09 22:59",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "rotazione verso obbligazioni"
+    },
+    {
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+      "headline_it": "Politica Fed: Warsh sfida Trump su tassi",
+      "summary_it": "La valutazione negativa di Warsh indica potenziali rialzi dei tassi, pressando i mercati azionari e favorendo i titoli di stato.",
+      "summary_en": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "date": "2026-12-09 17:41",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "shift to bonds"
+    },
+    {
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "headline_it": "Inflazione spinge Fed a nuova salita",
+      "summary_it": "La prospettiva di un nuovo rialzo dei tassi mette pressione sui mercati azionari, con potenziali ribassi nei settori più sensibili ai costi di finanziamento.",
+      "summary_en": "Most of the survey respondents are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "date": "2026-12-08 14:32",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "headline_it": "Gates avverte di cyberattacchi settimanali con AI",
+      "summary_it": "La minaccia di attacchi frequenti potrebbe spingere gli investitori a ridurre l’esposizione nei titoli tecnologici, influenzando negativamente gli ETF di settore e l’indice globale.",
+      "summary_en": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "date": "2026-12-11 15:29",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "headline_it": "OpenAI lancia GPT‑6.3 con risposta modesta",
+      "summary_it": "Il nuovo modello di OpenAI, GPT‑6.3 Astra, arriva dopo un'accoglienza fredda del GPT‑6.2, indicando una possibile stagnazione nella crescita tecnologica. Gli ETF di tecnologia e il mercato ampio potrebbero subire pressioni di vendita a breve termine.",
+      "summary_en": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "date": "2026-12-11 19:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade",
+      "headline_it": "Congresso riduce finanziamenti alla blocata Iran",
+      "summary_it": "La riduzione dei fondi potrebbe diminuire la tensione, ma l’incertezza geopolitica rimane alta per gli ETF globali.",
+      "summary_en": "An imperfect peace is better than the risk of near-certain escalation.",
+      "source": "Foreign Policy",
+      "link": "https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/",
+      "date": "2026-12-10 19:21",
+      "score": 8.1,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "International"
+    },
+    {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "headline_it": "Regolamentazione bancaria: modernizzazione capitale finale",
+      "summary_it": "Le nuove regole della Fed rafforzano la stabilità del sistema bancario, con impatto moderato sui titoli di settore finanziario.",
+      "summary_en": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "date": "2026-12-10 16:45",
+      "score": 7.4,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [
+        "XLF"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "headline_it": "Proiezioni Fed: tassi e crescita in bilancio",
+      "summary_it": "Le proiezioni della Fed indicano una crescita moderata e tassi di inflazione sotto controllo, suggerendo una stabilità a breve termine per i mercati. Gli ETF di obbligazioni potrebbero beneficiare di aspettative di tassi stabili, mentre gli ETF azionari potrebbero rimanere neutri.",
+      "summary_en": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "date": "2026-12-09 19:00",
+      "score": 7.4,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "headline_it": "Inflazione spinta dalla guerra in Iran",
+      "summary_it": "L’aumento dei prezzi dell’energia e dei beni di consumo spinge l’inflazione, penalizzando gli ETF di settore energetico e il mercato azionario globale.",
+      "summary_en": "Americans have felt inflation at the gas pump, grocery store and just about everywhere else since the Iran war began.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "date": "2026-12-12 19:50",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "XLE"
+      ],
+      "rotation": "potenziale spostamento verso ETF di energia"
+    },
+    {
+      "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+      "headline_it": "Trump annuncia accordo di scambio prigionieri con Putin",
+      "summary_it": "L'annuncio di un accordo di scambio di prigionieri potrebbe aumentare l'incertezza geopolitica, influenzando negativamente i mercati internazionali e i titoli correlati.",
+      "summary_en": "President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a 3,404-person prisoner exchange with Ukraine.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "date": "2026-12-11 18:05",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+      "headline_it": "Nuovo PM israeliano: incertezza per i mercati",
+      "summary_it": "La nomina di Gadi Eisenkot introduce incertezza politica a Israele, potenzialmente influenzando i mercati globali e i settori legati all’area.",
+      "summary_en": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "date": "2026-12-11 14:28",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Trump urges Zelenskyy to make deal to end Ukraine war",
+      "headline_it": "Trump spinge Zelenskyy a negoziare pace",
+      "summary_it": "La richiesta di Trump potrebbe ridurre l’incertezza geopolitica, favorendo i mercati globali e gli ETF di azioni internazionali.",
+      "summary_en": "US President Donald Trump urged Ukrainian President Volodymyr Zelenskyy to reach a peace deal with Russia.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "date": "2026-12-12 21:35",
+      "score": 7.4,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "headline_it": "Regolamentazione liquidi: impatto sui titoli bancari",
+      "summary_it": "La revisione delle linee guida sulla liquidità potrebbe aumentare i requisiti di capitale per le banche, influenzando negativamente i fondi settoriali finanziari.",
+      "summary_en": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision The Basel Committee has published a targeted review of the Principles for Sound Liquidity Risk Management and Supervision. The proposal draws on the relevant inputs and insights the Committee has identified since 2008. The Principles remain relevant and do not require a major overhaul, while some key gaps warrant a targeted review.",
+      "source": "BIS",
+      "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+      "date": "2026-12-08 00:00",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLF"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "headline_it": "Azioni di enforcement della Fed su ex dipendenti bancari",
+      "summary_it": "La Fed ha avviato azioni disciplinari contro ex dipendenti di tre banche, indicando potenziali rischi di compliance per il settore finanziario. Gli ETF di settore finanziario potrebbero subire una leggera pressione, mentre il mercato ampio rimane relativamente stabile.",
+      "summary_en": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+      "date": "2026-12-11 16:00",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "XLF"
+      ],
+      "rotation": "possibile rotazione verso settori meno regolamentati"
+    },
+    {
+      "title": "Warning against Scams Using the Bank of Japan's Name",
+      "headline_it": "Allerta BOJ: truffe con nome bancario",
+      "summary_it": "La notizia avverte di frodi che usano il nome della Banca del Giappone, potenzialmente indebolendo la fiducia nel settore finanziario e influenzando i mercati più ampi.",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "date": "2026-12-08 01:00",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+      "headline_it": "Incidente di sicurezza informatica alla UK Atomic Energy Authority",
+      "summary_it": "La brecha di sicurezza, sebbene contenuta, solleva preoccupazioni sulla resilienza delle infrastrutture energetiche, potenzialmente influenzando gli ETF del settore energetico.",
+      "summary_en": "Nuclear fusion research agency says incident is &#039;contained&#039; and facilities remain secure days after breach discovered.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+      "date": "2026-12-12 18:12",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "headline_it": "ECB mantiene stabilità dei prezzi",
+      "summary_it": "La politica di stabilità dei prezzi dell’ECB tende a contenere l’inflazione, con impatto moderato sui mercati obbligazionari e sul mercato azionario europeo.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "date": "2026-12-10 07:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "headline_it": "ECB avverte rischi AI e crittografia",
+      "summary_it": "L’ECB sottolinea i pericoli emergenti dell’IA e della crittografia, potenzialmente influenzando la stabilità finanziaria e la fiducia nei criptoasset.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "date": "2026-12-09 17:30",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Crypto",
+        "Financials"
+      ],
+      "primary_sector": "Crypto",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Philip R. Lane: Interview with Le Monde",
+      "headline_it": "ECB mantiene stabilità dei prezzi",
+      "summary_it": "La decisione di mantenere la stabilità dei prezzi dell’ECB tende a sostenere i mercati obbligazionari e a ridurre l’incertezza sul mercato azionario europeo.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+      "date": "2026-12-08 07:30",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Mourning Jacky Liang, Asian New Yorkers grapple with what justice means",
+      "headline_it": "Morte di Jacky Liang: riflessioni sulla giustizia",
+      "summary_it": "La vicenda di Jacky Liang non ha impatto diretto sui mercati ETF, ma potrebbe influenzare l'immagine delle comunità urbane e la percezione sociale.",
+      "summary_en": "Community leaders warn that Liang Jie Cai&#039;s death should not be used to fuel anti-Black sentiment.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/12/mourning-jacky-liang-asian-new-yorkers-grapple-with-what-justice-means?traffic_source=rss",
+      "date": "2026-12-12 20:28",
+      "score": 4.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Consumers",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "headline_it": "Gaza: medici salvano neonato dopo attacco",
+      "summary_it": "Notizia di guerra non ha impatto diretto sui mercati ETF.",
+      "summary_en": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-12 12:44",
+      "score": 4.8,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    }
+  ]
+}

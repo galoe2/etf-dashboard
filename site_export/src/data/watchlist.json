@@ -1,6 +1,6 @@
 {
   "month": "2026-08",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "items": [
     {
       "ticker": "NOW",
@@ -8,12 +8,12 @@
       "name": "ServiceNow, Inc.",
       "type": "stock",
       "note": "Software enterprise · workflow e AI agent",
-      "price": 84.46,
+      "price": 75.55,
       "currency": "USD",
-      "mtd": -6.86,
-      "ytd": -44.87,
-      "m3": -40.21,
-      "from_high": -51.32
+      "mtd": -16.69,
+      "ytd": -50.68,
+      "m3": -46.93,
+      "from_high": -56.33
     },
     {
       "ticker": "CRM",
@@ -21,12 +21,12 @@
       "name": "Salesforce, Inc.",
       "type": "stock",
       "note": "Software enterprise · CRM e agentic AI",
-      "price": 180.23,
+      "price": 164.55,
       "currency": "USD",
-      "mtd": -6.89,
-      "ytd": -31.5,
-      "m3": -30.35,
-      "from_high": -31.84
+      "mtd": -14.99,
+      "ytd": -37.46,
+      "m3": -36.46,
+      "from_high": -37.77
     },
     {
       "ticker": "NKLR",
@@ -34,12 +34,12 @@
       "name": "Terra Innovatum Global N.V.",
       "type": "stock",
       "note": "Micro-reattori nucleari (SMR)",
-      "price": 1.51,
+      "price": 1.2,
       "currency": "USD",
-      "mtd": -21.35,
-      "ytd": -67.32,
-      "m3": -71.35,
-      "from_high": -80.44
+      "mtd": -37.5,
+      "ytd": -74.03,
+      "m3": -74.58,
+      "from_high": -84.46
     },
     {
       "ticker": "GFT",
@@ -47,12 +47,12 @@
       "name": "GFT Technologies SE",
       "type": "stock",
       "note": "IT services per banche e assicurazioni",
-      "price": 26.0,
+      "price": 24.65,
       "currency": "EUR",
-      "mtd": 1.96,
-      "ytd": 40.69,
-      "m3": 4.21,
-      "from_high": -10.81
+      "mtd": -3.33,
+      "ytd": 33.39,
+      "m3": -7.16,
+      "from_high": -15.44
     },
     {
       "ticker": "JEDI",
@@ -60,12 +60,12 @@
       "name": "VanEck Space Innovators UCITS ETF A USD Acc",
       "type": "etf",
       "note": "Space economy · UCITS (Borsa Italiana)",
-      "price": 63.8,
+      "price": 63.15,
       "currency": "EUR",
-      "mtd": 2.42,
-      "ytd": 9.66,
-      "m3": -9.89,
-      "from_high": -46.03
+      "mtd": 1.38,
+      "ytd": 8.54,
+      "m3": -4.54,
+      "from_high": -46.58
     },
     {
       "ticker": "ARKG",
@@ -73,12 +73,12 @@
       "name": "ARK Genomic Revolution ETF",
       "type": "etf",
       "note": "Genomica e biotech innovativo",
-      "price": 45.36,
+      "price": 42.02,
       "currency": "USD",
-      "mtd": 4.28,
-      "ytd": 56.58,
-      "m3": -3.78,
-      "from_high": -20.1
+      "mtd": -3.4,
+      "ytd": 45.05,
+      "m3": -10.21,
+      "from_high": -25.98
     },
     {
       "ticker": "KOID",
@@ -86,12 +86,12 @@
       "name": "KraneShares Global Humanoid Robotics and Physical AI Index ETF",
       "type": "etf",
       "note": "Robotica umanoide e physical AI",
-      "price": 32.69,
+      "price": 32.56,
       "currency": "USD",
-      "mtd": -1.92,
-      "ytd": 2.65,
-      "m3": -10.24,
-      "from_high": -24.43
+      "mtd": -2.31,
+      "ytd": 2.24,
+      "m3": -6.19,
+      "from_high": -24.73
     }
   ]
 }

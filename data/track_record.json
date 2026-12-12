@@ -1,42 +1,54 @@
 {
-  "date": "December 05, 2026",
-  "week": "2026-W49",
+  "date": "December 12, 2026",
+  "week": "2026-W50",
   "ideas": [
     {
-      "ticker": "IBB",
-      "price": 228.32,
+      "ticker": "KWEB",
+      "price": 22.39,
       "direction": "long",
-      "desc": "Biotech Large Cap"
+      "desc": "China Internet"
+    },
+    {
+      "ticker": "SPY",
+      "price": 705.29,
+      "direction": "long",
+      "desc": "S&P 500"
     },
     {
       "ticker": "XLE",
-      "price": 62.91,
+      "price": 58.82,
       "direction": "long",
       "desc": "Oil & Gas"
     },
     {
+      "ticker": "LQD",
+      "price": 103.79,
+      "direction": "long",
+      "desc": "Investment Grade"
+    },
+    {
+      "ticker": "ARKG",
+      "price": 42.02,
+      "direction": "long",
+      "desc": "Genomics"
+    },
+    {
+      "ticker": "USO",
+      "price": 128.87,
+      "direction": "long",
+      "desc": "Crude Oil"
+    },
+    {
+      "ticker": "TLT",
+      "price": 81.78,
+      "direction": "long",
+      "desc": "20Y+ Treasury"
+    },
+    {
       "ticker": "QQQ",
-      "price": 654.41,
+      "price": 640.57,
       "direction": "long",
       "desc": "Nasdaq 100"
-    },
-    {
-      "ticker": "HACK",
-      "price": 143.26,
-      "direction": "long",
-      "desc": "Cybersecurity"
-    },
-    {
-      "ticker": "BITO",
-      "price": 12.92,
-      "direction": "long",
-      "desc": "Bitcoin Futures"
-    },
-    {
-      "ticker": "SPY",
-      "price": 728.08,
-      "direction": "long",
-      "desc": "S&P 500"
     }
   ]
 }

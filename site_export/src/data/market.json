@@ -1,130 +1,130 @@
 {
-  "week": "2026-W49",
-  "updated": "2026-12-05",
-  "comment": "Settimana a -0,0% per SPY, 7/13 settori positivi: in testa tecnologia e semiconduttori (+5,1%), in coda cripto (-10,4%). Flussi in ingresso: energia, sanità.",
+  "week": "2026-W50",
+  "updated": "2026-12-12",
+  "comment": "Settimana a -3,1% per SPY, 2/13 settori positivi: in testa obbligazioni (+0,6%), in coda utility (-5,8%). Flussi in ingresso: consumi.",
   "overview": {
-    "spy_1w": -0.03,
-    "qqq_1w": 0.53,
-    "breadth": "7/13",
-    "realized_vol": 31.1,
+    "spy_1w": -3.13,
+    "qqq_1w": -2.11,
+    "breadth": "2/13",
+    "realized_vol": 27.0,
     "risk_score": 100
   },
   "gainers": [
     {
-      "t": "HACK",
-      "d": "Cybersecurity",
-      "w1": 15.53
+      "t": "KWEB",
+      "d": "China Internet",
+      "w1": 6.37
     },
     {
-      "t": "CIBR",
-      "d": "Cyber Defense",
-      "w1": 14.11
+      "t": "XLC",
+      "d": "Communications",
+      "w1": 2.73
     },
     {
-      "t": "ARKG",
-      "d": "Genomics",
-      "w1": 8.54
+      "t": "ESPO",
+      "d": "Gaming",
+      "w1": 2.37
     },
     {
-      "t": "QCLN",
-      "d": "Clean Tech",
-      "w1": 6.41
+      "t": "JETS",
+      "d": "Airlines",
+      "w1": 2.2
     },
     {
-      "t": "CLOU",
-      "d": "Cloud Software",
-      "w1": 6.14
+      "t": "TLT",
+      "d": "20Y+ Treasury",
+      "w1": 1.58
     }
   ],
   "losers": [
     {
-      "t": "BITO",
-      "d": "Bitcoin Futures",
-      "w1": -18.74
+      "t": "ARKG",
+      "d": "Genomics",
+      "w1": -7.36
     },
     {
-      "t": "KWEB",
-      "d": "China Internet",
-      "w1": -4.79
+      "t": "QCLN",
+      "d": "Clean Tech",
+      "w1": -7.06
     },
     {
-      "t": "ITB",
-      "d": "Homebuilders",
-      "w1": -3.44
+      "t": "USO",
+      "d": "Crude Oil",
+      "w1": -7.01
     },
     {
-      "t": "FINX",
-      "d": "Fintech",
-      "w1": -2.51
+      "t": "CLOU",
+      "d": "Cloud Software",
+      "w1": -6.78
     },
     {
-      "t": "BLOK",
-      "d": "Blockchain",
-      "w1": -2.17
+      "t": "XLE",
+      "d": "Oil & Gas",
+      "w1": -6.5
     }
   ],
   "overbought": [
     {
+      "t": "TLT",
+      "d": "20Y+ Treasury",
+      "rsi": 60.4
+    },
+    {
+      "t": "LQD",
+      "d": "Investment Grade",
+      "rsi": 59.2
+    },
+    {
+      "t": "XLC",
+      "d": "Communications",
+      "rsi": 57.7
+    },
+    {
       "t": "HACK",
       "d": "Cybersecurity",
-      "rsi": 72.6
+      "rsi": 57.6
     },
     {
-      "t": "CIBR",
-      "d": "Cyber Defense",
-      "rsi": 70.0
-    },
-    {
-      "t": "IBB",
-      "d": "Biotech Large Cap",
-      "rsi": 65.3
-    },
-    {
-      "t": "XBI",
-      "d": "Biotech Small Cap",
-      "rsi": 63.9
-    },
-    {
-      "t": "XLU",
-      "d": "Utilities",
-      "rsi": 62.2
+      "t": "ITA",
+      "d": "Aerospace & Defense",
+      "rsi": 57.4
     }
   ],
   "oversold": [
     {
       "t": "BITO",
       "d": "Bitcoin Futures",
-      "rsi": 19.5
+      "rsi": 23.3
     },
     {
-      "t": "KWEB",
-      "d": "China Internet",
-      "rsi": 35.3
+      "t": "XLE",
+      "d": "Oil & Gas",
+      "rsi": 32.3
     },
     {
-      "t": "BLOK",
-      "d": "Blockchain",
-      "rsi": 38.3
+      "t": "XLU",
+      "d": "Utilities",
+      "rsi": 33.8
     },
     {
-      "t": "FINX",
-      "d": "Fintech",
-      "rsi": 40.4
+      "t": "USO",
+      "d": "Crude Oil",
+      "rsi": 34.5
     },
     {
-      "t": "HYG",
-      "d": "High Yield",
-      "rsi": 40.6
+      "t": "XLF",
+      "d": "Financial Sector",
+      "rsi": 35.4
     }
   ],
   "pipeline": {
-    "week": "2026-W49",
+    "week": "2026-W50",
     "etfs": 105,
     "sectors": 13,
     "regions": 8,
-    "regime": "ROTATIONAL",
+    "regime": "RISK-OFF",
     "risk_score": 100,
-    "report": "/reports/ETF_Report_2026-W49.html"
+    "report": "/reports/ETF_Report_2026-W50.html"
   },
-  "spy_spark": "2.0,2.0 9.5,4.4 17.0,4.9 24.5,5.6 32.0,8.8 39.5,5.8 47.0,16.0 54.5,9.9 62.0,10.0"
+  "spy_spark": "2.0,2.0 9.5,2.6 17.0,3.4 24.5,7.3 32.0,3.7 39.5,16.0 47.0,8.7 54.5,8.7 62.0,13.0"
 }
