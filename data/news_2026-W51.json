@@ -1,0 +1,1357 @@
+{
+  "generated": "2026-12-19T13:43:36.320530",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 39,
+      "top": [
+        {
+          "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+          "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 33,
+      "top": [
+        {
+          "headline": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+          "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats&#039;.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+          "summary": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 12,
+      "top": [
+        {
+          "headline": "Wall Street teme debito AI",
+          "summary": "Domanda AI continua, ma difficoltà di finanziamento può frenare l’espansione dei data center.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Energia: Constellation Energy un'opportunità di acquisto",
+          "summary": "Il forte risultato di Constellation Energy e l'espansione della produzione nucleare indicano un potenziale di crescita, mentre le preoccupazioni sui data center potrebbero spingere verso una rotazione verso il settore energetico.",
+          "impact": "bullish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
+          "etf_tickers": [
+            "XLE"
+          ]
+        },
+        {
+          "headline": "Microsoft accelera sicurezza quantistica entro 2027",
+          "summary": "La rapida adozione di crittografia quantistica può rallentare la crescita di Microsoft e dei suoi concorrenti, influenzando negativamente i titoli tecnologici e l’indice ampio.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Financials": {
+      "count": 21,
+      "top": [
+        {
+          "headline": "ECB wage tracker at 2.7% in 2027",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "ECB selects design for new euro banknotes",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Energy": {
+      "count": 25,
+      "top": [
+        {
+          "headline": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+          "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+          "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+          "summary": "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 25,
+      "top": [
+        {
+          "headline": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
+          "summary": "China is gradually but continuously making inroads into the Central Asian market with hi-tech air defense systems. During a military parade on September 27, Turkmenistan for the first time displayed the FK-2000, a short-range Chinese air defense system. The FK-2000 is the fourth Chinese surface-to-air missile system operated by Turkmenistan, alongside the anti-aircraft missile system HQ-12 (KS-1A), HQ-9 long-range and HQ-7 short-range air-defense systems. Chinese air-defense systems are rapidly expanding across Central Asia, a defense market long…",
+          "impact": "bearish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+          "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
+          "impact": "neutral",
+          "source": "Bank of England",
+          "score": 10.0,
+          "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+          "summary": "Exchange of letters between the Governor and the Chancellor",
+          "impact": "neutral",
+          "source": "Bank of England",
+          "score": 10.0,
+          "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 1,
+      "top": [
+        {
+          "headline": "Cybersecurity emergenti contro attacchi AI",
+          "summary": "Le piccole aziende di cybersecurity si posizionano per sfruttare la crescente domanda di soluzioni anti-AI, potenziando la performance dei fondi tecnologici.",
+          "impact": "bullish",
+          "source": "CNBC Finance",
+          "score": 7.4,
+          "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+          "etf_tickers": [
+            "QQQ"
+          ]
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 19,
+      "top": [
+        {
+          "headline": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+          "summary": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and power station in Riyadh, Houthi military spokesman Yahya Saree said, along with another refinery and power station in Jazan, and the Hawiyah gas plant in the Eastern Province. The Houthis claimed the strikes caused fires and significant damage. Those…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Iran's Factories Lose Power as Gas Shortages Worsen",
+          "summary": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to recover until 2028. Iran's National Iranian Gas Company warned Friday that household consumption was eating into gas supplies needed by power plants and industry. Residential, commercial, and small industrial customers consumed 574 million cubic meters of gas over the previous 24 hours, compared with total national production of…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Russia’s Subsidies for Fuel Producers Double to Record High",
+          "summary": "Russia is set to pay record-high annual subsidies to its fuel producers, more than double the 2025 expense, while its fuel production has been hit by incessant Ukrainian drone strikes. Russia has a so-called damper mechanism as a form of fuel subsidy. Under this mechanism in place since 2019, oil refiners are being compensated by the federal government with payments to keep domestic fuel prices in check. This year’s distorted oil and fuel markets and the record-high international diesel and gasoline prices due to the Iran war have had an…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 15,
+      "top": [
+        {
+          "headline": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+          "summary": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+          "impact": "neutral",
+          "source": "Bank of England",
+          "score": 10.0,
+          "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Monetary Policy Committee dates for 2028",
+          "summary": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+          "impact": "neutral",
+          "source": "Bank of England",
+          "score": 10.0,
+          "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "summary": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+          "impact": "neutral",
+          "source": "ECB",
+          "score": 10.0,
+          "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "etf_tickers": []
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "rotazione verso Energy e Commodities",
+      "source": "CNBC World",
+      "score": 8.7
+    },
+    {
+      "signal": "Bonds to equities",
+      "source": "MarketWatch",
+      "score": 8.7
+    },
+    {
+      "signal": "International",
+      "source": "CNBC World",
+      "score": 8.1
+    },
+    {
+      "signal": "Energy",
+      "source": "CNBC World",
+      "score": 8.1
+    },
+    {
+      "signal": "Possibile rotazione verso asset più sicuri come obbligazioni",
+      "source": "MarketWatch",
+      "score": 8.1
+    }
+  ],
+  "articles": [
+    {
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19 00:33",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18 19:55",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "UNIFIL’s 48 years in Lebanon: A history of the UN’s deadliest mission",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "date": "2026-12-19 11:20",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats&#039;.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "date": "2026-12-19 11:08",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
+      "date": "2026-12-19 10:35",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+      "date": "2026-12-19 08:55",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Industrials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
+      "date": "2026-12-19 08:53",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+      "date": "2026-12-19 08:41",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Hashem Khudair&#039;s modest strawberry farm seeks to revive Gaza&#039;s agricultural spirit after years of destruction from war.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss",
+      "date": "2026-12-19 08:11",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s managing agents, following the successful completion of a pilot.",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "date": "2026-12-18 10:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Bank of England’s Monetary Policy Committee is responsible for making decisions about Bank Rate.",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "date": "2026-12-17 12:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Exchange of letters between the Governor and the Chancellor",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "date": "2026-12-17 12:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Monetary Policy Committee dates for 2028",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Provisional dates for Monetary Policy Committee (MPC) announcements on Bank Rate and publication of MPC meeting minutes and the quarterly Monetary Policy Report.",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "date": "2026-12-17 12:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "date": "2026-12-18 14:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "date": "2026-12-18 09:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "date": "2026-12-17 14:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Monetary policy decisions",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "date": "2026-12-17 13:15",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB selects design for new euro banknotes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "date": "2026-12-14 16:40",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "date": "2026-12-14 15:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Yemen's Houthis claimed attacks on two Saudi oil refineries, two power stations, and a natural gas plant on Friday. Saudi Arabia has confirmed an attack on an electricity distribution station in Jazan, but has not reported damage to either refinery or the gas plant. The group targeted a refinery and power station in Riyadh, Houthi military spokesman Yahya Saree said, along with another refinery and power station in Jazan, and the Hawiyah gas plant in the Eastern Province. The Houthis claimed the strikes caused fires and significant damage. Those…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+      "date": "2026-12-18 21:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China Is Breaking Russia’s Grip on Central Asia’s Arms Market",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "China is gradually but continuously making inroads into the Central Asian market with hi-tech air defense systems. During a military parade on September 27, Turkmenistan for the first time displayed the FK-2000, a short-range Chinese air defense system. The FK-2000 is the fourth Chinese surface-to-air missile system operated by Turkmenistan, alongside the anti-aircraft missile system HQ-12 (KS-1A), HQ-9 long-range and HQ-7 short-range air-defense systems. Chinese air-defense systems are rapidly expanding across Central Asia, a defense market long…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Geopolitics/Asia/China-Is-Breaking-Russias-Grip-on-Central-Asias-Arms-Market.html",
+      "date": "2026-12-18 19:00",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iran is keeping universities closed and cutting electricity to industrial parks for as many as three days a week as natural gas shortages worsen, with some of the production capacity lost during the war not expected to recover until 2028. Iran's National Iranian Gas Company warned Friday that household consumption was eating into gas supplies needed by power plants and industry. Residential, commercial, and small industrial customers consumed 574 million cubic meters of gas over the previous 24 hours, compared with total national production of…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+      "date": "2026-12-18 17:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Russia’s Subsidies for Fuel Producers Double to Record High",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Russia is set to pay record-high annual subsidies to its fuel producers, more than double the 2025 expense, while its fuel production has been hit by incessant Ukrainian drone strikes. Russia has a so-called damper mechanism as a form of fuel subsidy. Under this mechanism in place since 2019, oil refiners are being compensated by the federal government with payments to keep domestic fuel prices in check. This year’s distorted oil and fuel markets and the record-high international diesel and gasoline prices due to the Iran war have had an…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Subsidies-for-Fuel-Producers-Double-to-Record-High.html",
+      "date": "2026-12-18 16:30",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks on navigation in the Hormuz Strait have been relentless; however, a potential geographic extension to Iraqi waters adds further geopolitical risks to oil prices. A worsening outlook in the Middle East was partially mitigated by news of temporary Russia-Ukraine ceasefires and generally weak Asian demand; however,…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+      "date": "2026-12-18 16:00",
+      "score": 10.0,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Chinese and Indian refiners demand flexibility and exemption clauses in the 2027 term contracts with the Middle Eastern producers following this year’s disruption to supplies amid the Iran war, industry sources have told Reuters. Just two weeks before the new year, refiners in the top Asian crude oil-importing countries demand more favorable terms, and many are yet to sign the contracts for 2027, compared to the pre-war negotiating cycle which typically saw refiners signing the deals for the following year by the end of October. But this…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
+      "date": "2026-12-18 13:30",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "headline_it": "Aumento del 5% del petrolio a causa di attacchi iraniani",
+      "summary_it": "Il rialzo dei prezzi del petrolio spinge gli ETF energetici e di materie prime verso l’alto, con potenziali guadagni per i fondi che detengono exposure al settore energetico.",
+      "summary_en": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "date": "2026-12-18 20:06",
+      "score": 8.7,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "rotazione verso Energy e Commodities"
+    },
+    {
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "headline_it": "Indicatore obbligazionario prevede ulteriore ribasso azionario",
+      "summary_it": "Il diffuso spread di credito indica che il mercato azionario potrebbe continuare a scendere, penalizzando gli ETF di indice e quelli obbligazionari a lungo termine.",
+      "summary_en": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&amp;P 500",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+      "date": "2026-12-19 13:31",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "Bonds to equities"
+    },
+    {
+      "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+      "headline_it": "Wall Street teme debito AI",
+      "summary_it": "Domanda AI continua, ma difficoltà di finanziamento può frenare l’espansione dei data center.",
+      "summary_en": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+      "date": "2026-12-17 13:06",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "headline_it": "India punta su esportazioni per diventare potenza $2 trilioni",
+      "summary_it": "Le nuove trattative commerciali di Modi puntano a trasformare l’India in un grande esportatore, potenziando la crescita del settore internazionale e del mercato globale.",
+      "summary_en": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "date": "2026-12-17 08:56",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": "International"
+    },
+    {
+      "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
+      "headline_it": "Energia: Constellation Energy un'opportunità di acquisto",
+      "summary_it": "Il forte risultato di Constellation Energy e l'espansione della produzione nucleare indicano un potenziale di crescita, mentre le preoccupazioni sui data center potrebbero spingere verso una rotazione verso il settore energetico.",
+      "summary_en": "Constellation Energy's strong earnings, nuclear power expansion and growing electricity demand present a buying opportunity as data center concerns weigh on shares.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
+      "date": "2026-12-18 16:23",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "Energy"
+    },
+    {
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "headline_it": "Microsoft accelera sicurezza quantistica entro 2027",
+      "summary_it": "La rapida adozione di crittografia quantistica può rallentare la crescita di Microsoft e dei suoi concorrenti, influenzando negativamente i titoli tecnologici e l’indice ampio.",
+      "summary_en": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "date": "2026-12-18 19:58",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+      "headline_it": "Teoria chipdollar: AI rafforza il dollaro, ma con difetti",
+      "summary_it": "La teoria suggerisce che l’IA e i semiconduttori alimentino la forza del dollaro, ma un difetto critico potrebbe indebolire i titoli tecnologici e l’andamento generale del mercato.",
+      "summary_en": "Chipdollar describes a new era of U.S. dollar strength driven by commerce tied to artificial intelligence and semiconductors rather than oil.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+      "date": "2026-12-19 13:20",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "headline_it": "Rischio AI: banche sotto attacco cyber",
+      "summary_it": "L’aumento delle minacce AI aiuta a spostare l’attenzione verso i settori tecnologici e finanziari, con potenziali rialzi di volatilità e premi di rischio.",
+      "summary_en": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "date": "2026-12-18 23:32",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "XLF"
+      ],
+      "rotation": "Possibile rotazione verso asset più sicuri come obbligazioni"
+    },
+    {
+      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "headline_it": "Cybersecurity: investimento contrario all'AI",
+      "summary_it": "Le azioni di cybersecurity mantengono domanda indipendentemente dall'andamento dell'AI, rendendole un asset attraente per i portafogli ETF tecnologici.",
+      "summary_en": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "date": "2026-12-18 22:01",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": "potenziale rialzo nei settori tecnologici"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "headline_it": "ECB alza tassi, inflazione in crescita",
+      "summary_it": "L'aumento dei tassi da parte della BCE pregiudica i mercati globali, con particolare pressione sui titoli tecnologici e sul mercato azionario globale.",
+      "summary_en": "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, not returning to its 2% target until 2029.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "date": "2026-12-17 15:09",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "headline_it": "Banche centrali europee alza i tassi entro fine anno",
+      "summary_it": "L’aumento dei tassi da parte della BCE e della Banca d’Inghilterra pregiudica i mercati azionari, con particolare impatto sui settori finanziari e sui titoli di crescita.",
+      "summary_en": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "date": "2026-12-17 00:01",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": "Financials"
+    },
+    {
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "headline_it": "Lutnick sotto pressione: rischio per il settore chip",
+      "summary_it": "La possibile dimissione di Lutnick potrebbe indebolire la politica di controllo delle esportazioni di chip, influenzando negativamente i titoli tecnologici e l'indice globale.",
+      "summary_en": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "date": "2026-12-18 22:43",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "headline_it": "AI innesca timori inflazionistici",
+      "summary_it": "Il rischio di inflazione legato all’IA potrebbe indebolire i titoli tecnologici, mentre l’energia e i mercati generali potrebbero subire un rallentamento.",
+      "summary_en": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "date": "2026-12-17 19:40",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SPY",
+        "XLE"
+      ],
+      "rotation": "Tech & Semiconductors → Energy"
+    },
+    {
+      "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "headline_it": "Banche in perdita continua, settore in mercato ribassista",
+      "summary_it": "La perdita di 12 sessioni consecutive di ETF bancari ha intensificato la pressione sul settore finanziario, spingendo gli investitori a ridurre l’esposizione a titoli bancari.",
+      "summary_en": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "date": "2026-12-16 22:44",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Financials",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "XLF"
+      ],
+      "rotation": "rotazione verso settori più stabili come Broad Market"
+    },
+    {
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "headline_it": "Fed prevede ulteriori rialzi, AI in primo piano",
+      "summary_it": "La prospettiva di ulteriori aumenti dei tassi e l'enfasi sull'IA suggeriscono pressione sui titoli tecnologici, con potenziale impatto negativo sui fondi settoriali e sul mercato ampio.",
+      "summary_en": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "date": "2026-12-15 20:34",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": "Tech & Semiconductors"
+    },
+    {
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "headline_it": "Fed prevede più rialzi per combattere l'inflazione",
+      "summary_it": "La prospettiva di ulteriori rialzi di tasso potrebbe indebolire i mercati azionari, in particolare i settori sensibili ai tassi.",
+      "summary_en": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "date": "2026-12-14 14:31",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+      "headline_it": "Fed in difficoltà: potenziale impatto sui mercati",
+      "summary_it": "La possibile inabilità di Warsh a gestire la situazione di Cook potrebbe indebolire la fiducia nei mercati, spingendo gli investitori verso obbligazioni a basso rischio.",
+      "summary_en": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "date": "2026-12-14 13:08",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": "rotazione verso obbligazioni"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "headline_it": "Cybersecurity emergenti contro attacchi AI",
+      "summary_it": "Le piccole aziende di cybersecurity si posizionano per sfruttare la crescente domanda di soluzioni anti-AI, potenziando la performance dei fondi tecnologici.",
+      "summary_en": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "date": "2026-12-17 13:51",
+      "score": 7.4,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "headline_it": "Fed aggiorna soglie bancarie",
+      "summary_it": "La proposta di aggiornamento delle soglie bancarie potrebbe influenzare la stabilità del settore finanziario e l'allocazione di capitali nei fondi ETF di settore.",
+      "summary_en": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "date": "2026-12-17 20:30",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "XLF"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "headline_it": "Azioni di enforcement della Fed su ex dipendente",
+      "summary_it": "La decisione della Fed potrebbe aumentare la vigilanza sul settore bancario, con potenziali effetti di pressione sui titoli di settore finanziario.",
+      "summary_en": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "date": "2026-12-17 16:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "headline_it": "ExxonMobil investe 14,5 bn $ in PNG",
+      "summary_it": "L’investimento rafforza la produzione di LNG di PNG, potenziando la domanda asiatica e sostenendo i prezzi dell’energia.",
+      "summary_en": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+      "date": "2026-12-18 02:24",
+      "score": 6.8,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "energia"
+    },
+    {
+      "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+      "headline_it": "Senato indaga l'inizio della guerra in Iran",
+      "summary_it": "La possibile udienza potrebbe aumentare l'incertezza di mercato, ma l'impatto immediato sugli ETF è limitato.",
+      "summary_en": "Coons said he expected a hearing on the war's origins, citing the conflict as one example of the Trump administration's failure to work with long-term partners.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/19/trump-senate-iran-war-investigation.html",
+      "date": "2026-12-19 12:20",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+      "headline_it": "Inflazione al dettaglio in India supera le previsioni",
+      "summary_it": "L’inflazione al dettaglio in India ha raggiunto il 6,17% a novembre, potenzialmente spingendo la RBI a ulteriori rialzi dei tassi. Ciò potrebbe esercitare pressione sui mercati globali, in particolare sui settori sensibili ai tassi di interesse.",
+      "summary_en": "India's retail inflation is expected to remain above the central bank's threshold of 6% for three consecutive quarters, and could lead to two more rate hikes.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+      "date": "2026-12-14 11:07",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "headline_it": "Fed termina azione di enforcement su Peoples Bank",
+      "summary_it": "La chiusura dell'azione di enforcement non influisce immediatamente sui principali ETF del settore bancario.",
+      "summary_en": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "date": "2026-12-17 16:00",
+      "score": 5.5,
+      "impact": "neutral",
+      "sectors": [
+        "Financials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "headline_it": "Lawsuit contro cambio nome Lago Ontario",
+      "summary_it": "La causa legale non ha impatto diretto sui mercati o ETF, ma potrebbe indicare tensioni diplomatiche tra USA e Canada.",
+      "summary_en": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "date": "2026-12-18 21:47",
+      "score": 4.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    }
+  ]
+}

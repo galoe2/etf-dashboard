@@ -1,130 +1,130 @@
 {
-  "week": "2026-W50",
-  "updated": "2026-12-12",
-  "comment": "Settimana a -3,1% per SPY, 2/13 settori positivi: in testa obbligazioni (+0,6%), in coda utility (-5,8%). Flussi in ingresso: consumi.",
+  "week": "2026-W51",
+  "updated": "2026-12-19",
+  "comment": "Settimana a +3,5% per SPY, 9/13 settori positivi: in testa tecnologia e semiconduttori (+8,5%), in coda immobiliare (-2,4%). Flussi in ingresso: finanziari, tecnologia e semiconduttori.",
   "overview": {
-    "spy_1w": -3.13,
-    "qqq_1w": -2.11,
-    "breadth": "2/13",
-    "realized_vol": 27.0,
+    "spy_1w": 3.47,
+    "qqq_1w": 5.83,
+    "breadth": "9/13",
+    "realized_vol": 30.2,
     "risk_score": 100
   },
   "gainers": [
     {
-      "t": "KWEB",
-      "d": "China Internet",
-      "w1": 6.37
-    },
-    {
-      "t": "XLC",
-      "d": "Communications",
-      "w1": 2.73
-    },
-    {
-      "t": "ESPO",
-      "d": "Gaming",
-      "w1": 2.37
-    },
-    {
-      "t": "JETS",
-      "d": "Airlines",
-      "w1": 2.2
-    },
-    {
-      "t": "TLT",
-      "d": "20Y+ Treasury",
-      "w1": 1.58
-    }
-  ],
-  "losers": [
-    {
       "t": "ARKG",
       "d": "Genomics",
-      "w1": -7.36
+      "w1": 11.45
     },
     {
-      "t": "QCLN",
-      "d": "Clean Tech",
-      "w1": -7.06
+      "t": "ARKK",
+      "d": "Disruptive Innovation",
+      "w1": 10.69
     },
     {
-      "t": "USO",
-      "d": "Crude Oil",
-      "w1": -7.01
-    },
-    {
-      "t": "CLOU",
-      "d": "Cloud Software",
-      "w1": -6.78
-    },
-    {
-      "t": "XLE",
-      "d": "Oil & Gas",
-      "w1": -6.5
-    }
-  ],
-  "overbought": [
-    {
-      "t": "TLT",
-      "d": "20Y+ Treasury",
-      "rsi": 60.4
-    },
-    {
-      "t": "LQD",
-      "d": "Investment Grade",
-      "rsi": 59.2
-    },
-    {
-      "t": "XLC",
-      "d": "Communications",
-      "rsi": 57.7
+      "t": "SMH",
+      "d": "Semiconductors",
+      "w1": 10.21
     },
     {
       "t": "HACK",
       "d": "Cybersecurity",
-      "rsi": 57.6
+      "w1": 10.15
     },
     {
-      "t": "ITA",
-      "d": "Aerospace & Defense",
-      "rsi": 57.4
+      "t": "SKYY",
+      "d": "Cloud Computing",
+      "w1": 9.8
+    }
+  ],
+  "losers": [
+    {
+      "t": "ITB",
+      "d": "Homebuilders",
+      "w1": -7.67
+    },
+    {
+      "t": "XHB",
+      "d": "Housing",
+      "w1": -4.7
+    },
+    {
+      "t": "JETS",
+      "d": "Airlines",
+      "w1": -4.31
+    },
+    {
+      "t": "KWEB",
+      "d": "China Internet",
+      "w1": -2.55
+    },
+    {
+      "t": "GDX",
+      "d": "Gold Miners",
+      "w1": -2.27
+    }
+  ],
+  "overbought": [
+    {
+      "t": "HACK",
+      "d": "Cybersecurity",
+      "rsi": 68.7
+    },
+    {
+      "t": "CIBR",
+      "d": "Cyber Defense",
+      "rsi": 67.9
+    },
+    {
+      "t": "XLC",
+      "d": "Communications",
+      "rsi": 62.8
+    },
+    {
+      "t": "SKYY",
+      "d": "Cloud Computing",
+      "rsi": 60.1
+    },
+    {
+      "t": "UFO",
+      "d": "Space",
+      "rsi": 58.6
     }
   ],
   "oversold": [
     {
       "t": "BITO",
       "d": "Bitcoin Futures",
-      "rsi": 23.3
+      "rsi": 27.7
     },
     {
-      "t": "XLE",
-      "d": "Oil & Gas",
-      "rsi": 32.3
+      "t": "ITB",
+      "d": "Homebuilders",
+      "rsi": 33.3
     },
     {
-      "t": "XLU",
-      "d": "Utilities",
-      "rsi": 33.8
+      "t": "XHB",
+      "d": "Housing",
+      "rsi": 39.8
     },
     {
-      "t": "USO",
-      "d": "Crude Oil",
-      "rsi": 34.5
+      "t": "SLV",
+      "d": "Silver",
+      "rsi": 40.9
     },
     {
-      "t": "XLF",
-      "d": "Financial Sector",
-      "rsi": 35.4
+      "t": "XLB",
+      "d": "Materials",
+      "rsi": 41.3
     }
   ],
   "pipeline": {
-    "week": "2026-W50",
+    "week": "2026-W51",
     "etfs": 105,
     "sectors": 13,
     "regions": 8,
-    "regime": "RISK-OFF",
+    "regime": "RISK-ON",
     "risk_score": 100,
-    "report": "/reports/ETF_Report_2026-W50.html"
+    "report": "/reports/ETF_Report_2026-W51.html"
   },
-  "spy_spark": "2.0,2.0 9.5,2.6 17.0,3.4 24.5,7.3 32.0,3.7 39.5,16.0 47.0,8.7 54.5,8.7 62.0,13.0"
+  "spy_spark": "2.0,2.0 9.5,2.8 17.0,6.9 24.5,3.1 32.0,16.0 39.5,8.3 47.0,8.4 54.5,12.9 62.0,8.0"
 }
