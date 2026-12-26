@@ -1,48 +1,36 @@
 {
-  "date": "December 19, 2026",
-  "week": "2026-W51",
+  "date": "December 26, 2026",
+  "week": "2026-W52",
   "ideas": [
     {
-      "ticker": "QQQ",
-      "price": 677.9,
-      "direction": "long",
-      "desc": "Nasdaq 100"
-    },
-    {
-      "ticker": "ARKG",
-      "price": 46.83,
-      "direction": "long",
-      "desc": "Genomics"
-    },
-    {
-      "ticker": "XLE",
-      "price": 60.05,
-      "direction": "long",
-      "desc": "Oil & Gas"
-    },
-    {
-      "ticker": "BITO",
-      "price": 12.1,
-      "direction": "long",
-      "desc": "Bitcoin Futures"
-    },
-    {
-      "ticker": "SPY",
-      "price": 727.39,
-      "direction": "long",
-      "desc": "S&P 500"
-    },
-    {
       "ticker": "SMH",
-      "price": 470.61,
+      "price": 448.65,
       "direction": "long",
       "desc": "Semiconductors"
     },
     {
-      "ticker": "ITB",
-      "price": 84.32,
+      "ticker": "BITO",
+      "price": 13.1,
       "direction": "long",
-      "desc": "Homebuilders"
+      "desc": "Bitcoin Futures"
+    },
+    {
+      "ticker": "XLC",
+      "price": 118.03,
+      "direction": "long",
+      "desc": "Communications"
+    },
+    {
+      "ticker": "QQQ",
+      "price": 680.84,
+      "direction": "long",
+      "desc": "Nasdaq 100"
+    },
+    {
+      "ticker": "SPY",
+      "price": 740.23,
+      "direction": "long",
+      "desc": "S&P 500"
     }
   ]
 }

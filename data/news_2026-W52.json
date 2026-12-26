@@ -1,0 +1,1346 @@
+{
+  "generated": "2026-12-26T14:34:11.556226",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 38,
+      "top": [
+        {
+          "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "impact": "bullish",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "China warns of global economic chaos over US chip law",
+          "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 38,
+      "top": [
+        {
+          "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+          "impact": "bearish",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Why are tensions high between the US and Cuba right now?",
+          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+          "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new military action against Iran. The pullback erased Tuesday’s gains in WTI and Brent, but February WTI remained slightly higher for the week. A surprise build in U.S. crude inventories and a firmer dollar added to Wednesday’s selling pressure.…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 10,
+      "top": [
+        {
+          "headline": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+          "summary": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter. The potential…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "summary": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.6,
+          "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+          "impact": "bullish",
+          "source": "CNBC Economy",
+          "score": 9.4,
+          "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Financials": {
+      "count": 12,
+      "top": [
+        {
+          "headline": "Japan’s megabanks are betting billions on India’s credit boom",
+          "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+          "impact": "bullish",
+          "source": "CNBC Economy",
+          "score": 9.9,
+          "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+          "summary": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+          "impact": "neutral",
+          "source": "Bank of England",
+          "score": 9.6,
+          "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Japanese Government Bonds Held by the Bank of Japan",
+          "summary": "",
+          "impact": "neutral",
+          "source": "Bank of Japan",
+          "score": 9.6,
+          "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Energy": {
+      "count": 33,
+      "top": [
+        {
+          "headline": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+          "summary": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea. This price level dampened demand for liquefied gas in the largest importing region and eventually prices moderated,…",
+          "impact": "mixed",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+          "summary": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a year of a tight global LNG market, with European and Asian prices doubling from last year. While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "The Political Aftermath of This Year’s Energy Shock",
+          "summary": "There is no going back to the way things were before the U.S.-Israeli war on Iran.",
+          "impact": "neutral",
+          "source": "Foreign Policy",
+          "score": 9.9,
+          "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 32,
+      "top": [
+        {
+          "headline": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+          "summary": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+          "impact": "neutral",
+          "source": "CNBC World",
+          "score": 9.9,
+          "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+          "summary": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 9.8,
+          "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+          "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+          "impact": "neutral",
+          "source": "MarketWatch",
+          "score": 9.8,
+          "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 1,
+      "top": [
+        {
+          "headline": "Cybersecurity emergenti fronteggiano attacchi AI",
+          "summary": "Le minori aziende di cybersecurity si preparano a contrastare gli attacchi AI, potenzialmente rafforzando la domanda di soluzioni di sicurezza, ma aumentando la pressione sui titoli tecnologici tradizionali.",
+          "impact": "bearish",
+          "source": "CNBC Finance",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+          "etf_tickers": [
+            "QQQ"
+          ]
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 29,
+      "top": [
+        {
+          "headline": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+          "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development of more wind and solar projects is expected to help Nigeria achieve its longer-term energy security goals. In August, President Bola Ahmed Tinubu signed the Deep Offshore Oil and Gas Projects Incentive (Tax Remission) Order 2026 to encourage greater…",
+          "impact": "bearish",
+          "source": "OilPrice",
+          "score": 9.5,
+          "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Japan’s Nuclear Comeback Is Running Out of Time",
+          "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.  In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and for nuclear power to contribute around 20…",
+          "impact": "neutral",
+          "source": "OilPrice",
+          "score": 9.4,
+          "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+          "summary": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed, diverted or cancelled.\nMore than 100 flights in Japan were cancelled on Saturday as the country braced for a “once-in-a-decade” snowfall. Over 80 were Japan Airlines flights and around 30 were operated by All Nippon Airways.\nSome flights between Hong Kong and Sapporo were severely delayed or diverted.\nThe Japan Meteorological Agency warned of heavy snow and blizzard in...",
+          "impact": "bearish",
+          "source": "SCMP",
+          "score": 9.4,
+          "link": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 8,
+      "top": [
+        {
+          "headline": "Bitcoin 2027: ciclo di 4 anni sotto pressione",
+          "summary": "Il potenziale rallentamento di Bitcoin a causa delle rate hikes e delle preoccupazioni sulla quantum computing potrebbe indebolire la domanda istituzionale, influenzando negativamente gli ETF di criptovalute e l'ampio mercato.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Pressioni inflazionistiche nei GVC: rischio per i mercati",
+          "summary": "Il documento evidenzia come gli shock di offerta nei catene di valore globali possano alimentare l’inflazione, con potenziali effetti negativi sui mercati azionari e sui settori industriali.",
+          "impact": "bearish",
+          "source": "Bank of Japan",
+          "score": 7.4,
+          "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+          "etf_tickers": [
+            "SPY",
+            "VTI",
+            "XLF"
+          ]
+        },
+        {
+          "headline": "ECB: Politica monetaria più restrittiva",
+          "summary": "L’intervista di Schnabel indica un possibile rafforzamento della politica restrittiva, pressando sui rendimenti obbligazionari e indebolendo i mercati azionari europei.",
+          "impact": "bearish",
+          "source": "ECB",
+          "score": 7.4,
+          "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+          "etf_tickers": []
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "Tech & Semiconductors",
+      "source": "CNBC Finance",
+      "score": 8.1
+    },
+    {
+      "signal": "International",
+      "source": "CNBC World",
+      "score": 8.1
+    },
+    {
+      "signal": "rotazione verso settori meno sensibili alle tariffe",
+      "source": "Foreign Policy",
+      "score": 8.1
+    },
+    {
+      "signal": "Possibile spostamento verso settori più difensivi come Utilities e Consumer Staples",
+      "source": "Bank of Japan",
+      "score": 7.4
+    },
+    {
+      "signal": "possibile spostamento verso asset più difensivi",
+      "source": "CNBC Finance",
+      "score": 7.4
+    }
+  ],
+  "articles": [
+    {
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26 13:50",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26 08:34",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China warns of global economic chaos over US chip law",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25 14:01",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24 19:53",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25 14:55",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were taking some of it back out after President Donald Trump said the U.S. had no immediate plan for new military action against Iran. The pullback erased Tuesday’s gains in WTI and Brent, but February WTI remained slightly higher for the week. A surprise build in U.S. crude inventories and a firmer dollar added to Wednesday’s selling pressure.…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "date": "2026-12-24 15:08",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Two months ago, the price of liquefied gas on the Asian spot market topped $30 per million British thermal units, as war-driven supply disruption weighed on market balance. Now, there's talk about a glut and dropping prices. In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea. This price level dampened demand for liquefied gas in the largest importing region and eventually prices moderated,…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "date": "2026-12-23 23:00",
+      "score": 10.0,
+      "impact": "mixed",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a year of a tight global LNG market, with European and Asian prices doubling from last year. While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "date": "2026-12-23 21:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains. Chinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter. The potential…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+      "date": "2026-12-23 20:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "date": "2026-12-23 05:07",
+      "score": 9.9,
+      "impact": "bullish",
+      "sectors": [
+        "Bonds",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+      "date": "2026-12-24 18:05",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Industrials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The Political Aftermath of This Year’s Energy Shock",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "There is no going back to the way things were before the U.S.-Israeli war on Iran.",
+      "source": "Foreign Policy",
+      "link": "https://foreignpolicy.com/2026/12/25/us-iran-war-energy-oil-hormuz-top-reads/",
+      "date": "2026-12-25 12:00",
+      "score": 9.9,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "date": "2026-12-25 13:30",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Buffett's children remain in control at Berkshire... for now",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "date": "2026-12-26 13:52",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Interior minister orders security units to deploy after Kataib Hezbollah threatened United States embassy.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+      "date": "2026-12-26 12:38",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Ebola death toll surpasses 7,000 in DR Congo",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+      "date": "2026-12-26 11:35",
+      "score": 9.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "date": "2026-12-22 08:00",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The Bank's Court of Directors acts as a unitary board, setting the organisation's strategy and budget and taking key decisions on resourcing and appointments. Required to meet a minimum seven times per year, it has five executive members from the Bank and up to nine non-executive members.",
+      "source": "Bank of England",
+      "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+      "date": "2026-12-23 14:00",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Financials",
+        "Industrials"
+      ],
+      "primary_sector": "Financials",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+      "date": "2026-12-24 06:07",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Financials"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+      "date": "2026-12-24 14:33",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Consumers",
+        "Industrials",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Consumers",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-25 16:09",
+      "score": 9.6,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development of more wind and solar projects is expected to help Nigeria achieve its longer-term energy security goals. In August, President Bola Ahmed Tinubu signed the Deep Offshore Oil and Gas Projects Incentive (Tax Remission) Order 2026 to encourage greater…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+      "date": "2026-12-25 20:00",
+      "score": 9.5,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "source": "CNBC Economy",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "date": "2026-12-24 06:41",
+      "score": 9.4,
+      "impact": "bullish",
+      "sectors": [
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "International",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government’s plans for broader decarbonisation. However, several challenges could prevent Japan from reaching its green transition targets unless it doubles down on its efforts to accelerate the shift.  In its Seventh Strategic Energy Plan from 2025, Japan set a goal for renewable energy to account for 40 to 50 per cent of electricity generation and for nuclear power to contribute around 20…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "date": "2026-12-24 20:00",
+      "score": 9.4,
+      "impact": "neutral",
+      "sectors": [
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Energy",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Hong Kong tourists face travel disruption as ‘once-in-a-decade’ snow batters Japan",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Severe blizzards and heavy snow in Japan have disrupted the travel plans of some Hong Kong holidaymakers, with flights delayed, diverted or cancelled.\nMore than 100 flights in Japan were cancelled on Saturday as the country braced for a “once-in-a-decade” snowfall. Over 80 were Japan Airlines flights and around 30 were operated by All Nippon Airways.\nSome flights between Hong Kong and Sapporo were severely delayed or diverted.\nThe Japan Meteorological Agency warned of heavy snow and blizzard in...",
+      "source": "SCMP",
+      "link": "https://www.scmp.com/news/hong-kong/article/3379410/hong-kong-tourists-face-travel-disruption-once-decade-snow-batters-japan",
+      "date": "2026-12-26 13:04",
+      "score": 9.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "headline_it": "IA autonoma minaccia i risparmi degli investitori",
+      "summary_it": "La minaccia di agenti AI autonomi potrebbe spaventare gli investitori, indebolendo la fiducia nei titoli tecnologici e nei fondi di mercato ampio. Gli ETF di settore tecnologico e di mercato generale potrebbero subire pressioni di vendita.",
+      "summary_en": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "date": "2026-12-25 20:30",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+      "headline_it": "Investimenti in cybersecurity per l'IA 2027",
+      "summary_it": "L'aumento degli attacchi AI spinge gli investitori verso titoli di cybersecurity, rafforzando il settore tecnologico.",
+      "summary_en": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "date": "2026-12-24 16:34",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SMH"
+      ],
+      "rotation": "Tech & Semiconductors"
+    },
+    {
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "headline_it": "Cybersecurity emergenti fronteggiano attacchi AI",
+      "summary_it": "Le minori aziende di cybersecurity si preparano a contrastare gli attacchi AI, potenzialmente rafforzando la domanda di soluzioni di sicurezza, ma aumentando la pressione sui titoli tecnologici tradizionali.",
+      "summary_en": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "date": "2026-12-23 15:55",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "headline_it": "IA accelera gli attacchi informatici",
+      "summary_it": "L’uso dell’IA da parte dei cybercriminali aumenta la frequenza e la sofisticazione degli attacchi, mettendo in difficoltà le aziende tecnologiche e potenzialmente indebolendo la fiducia degli investitori nei fondi tecnologici.",
+      "summary_en": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "date": "2026-12-25 12:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "headline_it": "Attacco AI a banca centrale e UBS a Miami",
+      "summary_it": "Le previsioni di Syz indicano un potenziale attacco informatico che potrebbe indebolire la fiducia nei mercati, spingendo gli ETF di tecnologia e finanziari verso ribassi. L’anticipazione di un trasferimento di UBS a Miami potrebbe creare volatilità nei settori bancari e di investimento globale.",
+      "summary_en": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+      "date": "2026-12-26 06:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+      "headline_it": "Missile russa in Finlandia: rischio geopolitico",
+      "summary_it": "L’incidente aumenta l’incertezza geopolitica, pesando sui mercati globali e sui settori internazionali.",
+      "summary_en": "Finland said Friday an object it shot down in its airspace two days ago was highly likely to have been a Russian cruise missile.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+      "date": "2026-12-25 16:38",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": "International"
+    },
+    {
+      "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+      "headline_it": "IA accelera gli attacchi informatici",
+      "summary_it": "L’uso dell’IA sta velocizzando gli attacchi cyber, aumentando i rischi per le infrastrutture tecnologiche e potenzialmente riducendo la performance dei fondi tecnologici.",
+      "summary_en": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+      "date": "2026-12-24 06:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "headline_it": "Bitcoin 2027: ciclo di 4 anni sotto pressione",
+      "summary_it": "Il potenziale rallentamento di Bitcoin a causa delle rate hikes e delle preoccupazioni sulla quantum computing potrebbe indebolire la domanda istituzionale, influenzando negativamente gli ETF di criptovalute e l'ampio mercato.",
+      "summary_en": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "date": "2026-12-23 21:02",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Crypto",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "What Has Trump’s Trade War Ever Done For Us?",
+      "headline_it": "Tariffe di Trump non hanno raggiunto gli obiettivi",
+      "summary_it": "Le tariffe in espansione hanno indebolito la crescita globale, penalizzando gli ETF di settore e del mercato ampio.",
+      "summary_en": "Two years of ever-expanding tariffs haven't achieved the administration's goals.",
+      "source": "Foreign Policy",
+      "link": "https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/",
+      "date": "2026-12-25 11:00",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SPY"
+      ],
+      "rotation": "rotazione verso settori meno sensibili alle tariffe"
+    },
+    {
+      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
+      "headline_it": "Pressioni inflazionistiche nei GVC: rischio per i mercati",
+      "summary_it": "Il documento evidenzia come gli shock di offerta nei catene di valore globali possano alimentare l’inflazione, con potenziali effetti negativi sui mercati azionari e sui settori industriali.",
+      "summary_en": "",
+      "source": "Bank of Japan",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "date": "2026-12-21 02:00",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VTI",
+        "XLF"
+      ],
+      "rotation": "Possibile spostamento verso settori più difensivi come Utilities e Consumer Staples"
+    },
+    {
+      "title": "Trump: Ukraine will soon receive U.S. air defense interceptors",
+      "headline_it": "Trump annuncia interceptor per Ucraina",
+      "summary_it": "L'arrivo di interceptor Patriot potrebbe rafforzare la spesa difesa, ma l'incertezza geopolitica tende a pesare sul mercato globale.",
+      "summary_en": "Trump says Ukraine will soon receive U.S. Patriot interceptors through NATO, which pays for them, after Russia's latest drone and missile attack.",
+      "source": "Seeking Alpha",
+      "link": "https://seekingalpha.com/news/4686744-trump-ukraine-will-soon-get-us-air-defense-interceptors?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "date": "2026-12-26 14:03",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "VTI"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+      "headline_it": "Rischio assicurativo 2027: pressione sui premi in Asia",
+      "summary_it": "Il continuo rischio di disastri e conflitti potrebbe mantenere i premi assicurativi alti, indebolendo i rendimenti dei settori finanziari e del mercato ampio.",
+      "summary_en": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+      "date": "2026-12-22 05:53",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "XLF"
+      ],
+      "rotation": "possibile spostamento verso asset più difensivi"
+    },
+    {
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "headline_it": "ECB: Politica monetaria più restrittiva",
+      "summary_it": "L’intervista di Schnabel indica un possibile rafforzamento della politica restrittiva, pressando sui rendimenti obbligazionari e indebolendo i mercati azionari europei.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "date": "2026-12-24 07:00",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": "rotazione verso obbligazioni"
+    },
+    {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "headline_it": "ECB rafforza buffer di capitale bancario",
+      "summary_it": "La nuova strategia macroprudenziale dell’ECB aumenta i requisiti di capitale, pressando sui profitti delle banche e potenzialmente riducendo la crescita del settore finanziario.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "date": "2026-12-21 11:00",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "rotazione verso settori meno sensibili al credito"
+    },
+    {
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+      "headline_it": "Conflitto Gaza aumenta rischi geopolitici",
+      "summary_it": "L’aumento delle violenze a Gaza intensifica l’incertezza geopolitica, con potenziali impatti negativi sui mercati globali e sui fondi che investono in regioni ad alto rischio.",
+      "summary_en": "The number of people killed in Israeli attacks across Gaza since last year&#039;s &#039;ceasefire&#039; has exceeded 1,830.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+      "date": "2026-12-26 13:13",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "headline_it": "Truppe US vicino Cuba: rischio geopolitico",
+      "summary_it": "La presenza della nave da guerra US vicino a Cuba aumenta l’incertezza geopolitica, potenzialmente pesante per i mercati globali e i settori internazionali.",
+      "summary_en": "USS Hershel &#039;Woody&#039; Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "date": "2026-12-26 09:35",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "War and inflation define uncertain future prospects for Iranians",
+      "headline_it": "Inflazione e guerra minacciano l'economia iraniana",
+      "summary_it": "La crisi energetica e le carenze alimentari peggiorano la situazione economica, con potenziali effetti negativi sui mercati energetici e di materie prime.",
+      "summary_en": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+      "date": "2026-12-26 06:26",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "headline_it": "Russia riprende attacchi in Ucraina dopo cessate il fuoco",
+      "summary_it": "L’aumento delle violenze in Ucraina può spingere i mercati globali verso la volatilità, penalizzando gli ETF che esponono a mercati emergenti e a settori legati alla sicurezza.",
+      "summary_en": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26 13:05",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "headline_it": "Fed mantiene requisiti di capitale 2026 fino a 2027",
+      "summary_it": "La decisione di mantenere i requisiti di capitale per le banche più grandi e complesse al livello 2026 non altera immediatamente i mercati, ma potrebbe influenzare la liquidità e la percezione del rischio nei settori bancari e nei fondi a reddito fisso.",
+      "summary_en": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "date": "2026-12-21 21:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "Industrials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "headline_it": "Proposte ECB per riforma prudenziale UE",
+      "summary_it": "Le proposte dell’ECB potrebbero influenzare la stabilità dei mercati europei e la regolamentazione bancaria, con potenziali effetti sui titoli di settore e sui fondi che investono in obbligazioni e azioni europee.",
+      "summary_en": "The European Central Bank (ECB) is the central bank of the European Union countries which have adopted the euro. Our main task is to maintain price stability in the euro area and so preserve the purchasing power of the single currency.",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "date": "2026-12-21 11:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "headline_it": "Decisione ECB 2026: impatto su mercati e obbligazioni",
+      "summary_it": "La decisione di politica monetaria dell’ECB per dicembre 2026 potrebbe influenzare i rendimenti obbligazionari e la liquidità del mercato azionario globale. Gli investitori dovrebbero monitorare le reazioni dei settori correlati.",
+      "summary_en": "",
+      "source": "ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "date": "2026-12-21 00:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Bonds",
+        "Broad Market"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "headline_it": "Russia attacca Kyiv dopo la tregua di Natale",
+      "summary_it": "L’attacco ha aumentato l’incertezza geopolitica, spingendo i mercati verso la volatilità e potenzialmente indebolendo gli ETF a esposizione globale e internazionale.",
+      "summary_en": "The first of three planned pauses in fighting for the holidays ended at 2101 GMT on Friday, just over an hour before the attack was reported.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "date": "2026-12-26 11:13",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "China says US must ‘stop threatening Cuba’",
+      "headline_it": "Cina chiama gli USA a cessare minacce a Cuba",
+      "summary_it": "La tensione tra Cina e USA potrebbe influenzare i mercati internazionali, creando incertezza per gli ETF globali.",
+      "summary_en": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+      "date": "2026-12-26 10:24",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": "International"
+    },
+    {
+      "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+      "headline_it": "Sudan: dichiarazione di guerra contro l'Ethiopia",
+      "summary_it": "La tensione tra Sudan ed Etiopia non ha impatto diretto sui principali ETF, ma potrebbe influenzare i mercati emergenti e i settori legati alla stabilità geopolitica.",
+      "summary_en": "Addis Ababa says it rejects attempts to attribute the RSF&#039;s recent attacks in Sudan to the Ethiopian state.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+      "date": "2026-12-26 07:55",
+      "score": 4.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Humiliation is a pillar of Zionism",
+      "headline_it": "Politica israeliana: impatto limitato sui mercati",
+      "summary_it": "Il commento politico non ha implicazioni dirette per gli ETF o i settori finanziari. Gli investitori dovrebbero monitorare eventuali sviluppi geopolitici che potrebbero influenzare i mercati globali.",
+      "summary_en": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+      "date": "2026-12-26 07:00",
+      "score": 4.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    }
+  ]
+}
