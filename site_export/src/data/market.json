@@ -1,130 +1,130 @@
 {
-  "week": "2026-W52",
-  "updated": "2026-12-26",
-  "comment": "Settimana a +3,3% per SPY, 12/13 settori positivi: in testa cripto (+5,4%), in coda sanità (-0,4%). Flussi in ingresso: utility, azionario internazionale.",
+  "week": "2027-W53",
+  "updated": "2027-01-02",
+  "comment": "Settimana a -1,5% per SPY, 2/13 settori positivi: in testa cripto (+0,2%), in coda immobiliare (-3,0%).",
   "overview": {
-    "spy_1w": 3.27,
-    "qqq_1w": 2.19,
-    "breadth": "12/13",
-    "realized_vol": 20.7,
+    "spy_1w": -1.5,
+    "qqq_1w": -2.18,
+    "breadth": "2/13",
+    "realized_vol": 20.2,
     "risk_score": 100
   },
   "gainers": [
     {
-      "t": "BITO",
-      "d": "Bitcoin Futures",
-      "w1": 7.56
-    },
-    {
       "t": "HACK",
       "d": "Cybersecurity",
-      "w1": 7.52
+      "w1": 5.69
+    },
+    {
+      "t": "BITO",
+      "d": "Bitcoin Futures",
+      "w1": 4.34
     },
     {
       "t": "CIBR",
       "d": "Cyber Defense",
-      "w1": 6.81
+      "w1": 3.86
     },
     {
-      "t": "XLC",
-      "d": "Communications",
-      "w1": 6.56
+      "t": "COPX",
+      "d": "Copper Miners",
+      "w1": 2.75
     },
     {
       "t": "XLE",
       "d": "Oil & Gas",
-      "w1": 6.48
+      "w1": 1.95
     }
   ],
   "losers": [
     {
       "t": "SMH",
       "d": "Semiconductors",
-      "w1": -3.94
+      "w1": -4.53
     },
     {
-      "t": "SLV",
-      "d": "Silver",
-      "w1": -2.52
+      "t": "BLOK",
+      "d": "Blockchain",
+      "w1": -3.98
     },
     {
-      "t": "XBI",
-      "d": "Biotech Small Cap",
-      "w1": -2.11
+      "t": "ITB",
+      "d": "Homebuilders",
+      "w1": -3.91
     },
     {
-      "t": "GLD",
-      "d": "Gold",
-      "w1": -1.99
+      "t": "FINX",
+      "d": "Fintech",
+      "w1": -3.72
     },
     {
-      "t": "ARKG",
-      "d": "Genomics",
-      "w1": -1.95
+      "t": "XHB",
+      "d": "Housing",
+      "w1": -3.62
     }
   ],
   "overbought": [
     {
       "t": "HACK",
       "d": "Cybersecurity",
-      "rsi": 70.7
-    },
-    {
-      "t": "XLRE",
-      "d": "Real Estate",
-      "rsi": 70.1
-    },
-    {
-      "t": "XLC",
-      "d": "Communications",
-      "rsi": 70.0
+      "rsi": 73.1
     },
     {
       "t": "CIBR",
       "d": "Cyber Defense",
-      "rsi": 69.5
+      "rsi": 70.6
     },
     {
-      "t": "VNQ",
-      "d": "REITs",
-      "rsi": 68.4
+      "t": "SKYY",
+      "d": "Cloud Computing",
+      "rsi": 59.6
+    },
+    {
+      "t": "REMX",
+      "d": "Rare Earth",
+      "rsi": 58.7
+    },
+    {
+      "t": "ESPO",
+      "d": "Gaming",
+      "rsi": 58.2
     }
   ],
   "oversold": [
     {
       "t": "ITB",
       "d": "Homebuilders",
-      "rsi": 36.1
+      "rsi": 28.6
     },
     {
-      "t": "BITO",
-      "d": "Bitcoin Futures",
-      "rsi": 41.2
+      "t": "TLT",
+      "d": "20Y+ Treasury",
+      "rsi": 29.4
+    },
+    {
+      "t": "LQD",
+      "d": "Investment Grade",
+      "rsi": 30.2
     },
     {
       "t": "XHB",
       "d": "Housing",
-      "rsi": 41.5
+      "rsi": 32.2
     },
     {
-      "t": "SLV",
-      "d": "Silver",
-      "rsi": 41.9
-    },
-    {
-      "t": "GLD",
-      "d": "Gold",
-      "rsi": 42.5
+      "t": "IWM",
+      "d": "Russell 2000",
+      "rsi": 39.2
     }
   ],
   "pipeline": {
-    "week": "2026-W52",
+    "week": "2027-W53",
     "etfs": 105,
     "sectors": 13,
     "regions": 8,
-    "regime": "RISK-ON",
+    "regime": "RISK-OFF",
     "risk_score": 100,
-    "report": "/reports/ETF_Report_2026-W52.html"
+    "report": "/reports/ETF_Report_2027-W53.html"
   },
-  "spy_spark": "2.0,2.0 9.5,6.3 17.0,2.3 24.5,16.0 32.0,7.8 39.5,7.9 47.0,12.7 54.5,7.5 62.0,4.8"
+  "spy_spark": "2.0,6.1 9.5,2.0 17.0,16.0 24.5,7.7 32.0,7.7 39.5,12.6 47.0,7.3 54.5,4.5 62.0,8.2"
 }

@@ -1,34 +1,46 @@
 {
-  "date": "December 26, 2026",
-  "week": "2026-W52",
+  "date": "January 02, 2027",
+  "week": "2027-W53",
   "ideas": [
     {
       "ticker": "SMH",
-      "price": 448.65,
+      "price": 431.04,
       "direction": "long",
       "desc": "Semiconductors"
     },
     {
-      "ticker": "BITO",
-      "price": 13.1,
+      "ticker": "XHB",
+      "price": 92.02,
       "direction": "long",
-      "desc": "Bitcoin Futures"
+      "desc": "Housing"
     },
     {
-      "ticker": "XLC",
-      "price": 118.03,
+      "ticker": "HACK",
+      "price": 160.05,
       "direction": "long",
-      "desc": "Communications"
+      "desc": "Cybersecurity"
     },
     {
       "ticker": "QQQ",
-      "price": 680.84,
+      "price": 662.52,
       "direction": "long",
       "desc": "Nasdaq 100"
     },
     {
+      "ticker": "TLT",
+      "price": 77.79,
+      "direction": "long",
+      "desc": "20Y+ Treasury"
+    },
+    {
+      "ticker": "CIBR",
+      "price": 122.77,
+      "direction": "long",
+      "desc": "Cyber Defense"
+    },
+    {
       "ticker": "SPY",
-      "price": 740.23,
+      "price": 723.41,
       "direction": "long",
       "desc": "S&P 500"
     }

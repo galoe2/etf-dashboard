@@ -1,0 +1,1447 @@
+{
+  "generated": "2027-01-02T14:57:28.293248",
+  "lookback_days": 7,
+  "total_articles": 50,
+  "sector_news": {
+    "Broad Market": {
+      "count": 39,
+      "top": [
+        {
+          "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+          "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+          "impact": "neutral",
+          "source": "BBC World",
+          "score": 10.0,
+          "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+          "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+          "summary": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "International": {
+      "count": 47,
+      "top": [
+        {
+          "headline": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+          "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+          "summary": "Eisenkot pledges to cripple Iran&#039;s nuclear and military capabilities as Israel renews its campaign against Tehran",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+          "summary": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Tech & Semiconductors": {
+      "count": 2,
+      "top": [
+        {
+          "headline": "IA autonoma minaccia sicurezza bancaria",
+          "summary": "La minaccia di agenti AI autonomi potrebbe spaventare gli investitori, indebolendo la fiducia nei titoli tecnologici e nei fondi di mercato ampio. Gli ETF legati a tecnologia e al mercato generale potrebbero subire pressioni di vendita.",
+          "impact": "bearish",
+          "source": "MarketWatch",
+          "score": 8.1,
+          "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        },
+        {
+          "headline": "Rischio cyber diminuito, NSA spinge upgrade",
+          "summary": "La riduzione dei rischi cyber può alleviare pressione sui titoli tecnologici, ma l’urgente richiesta di aggiornamenti di sicurezza potrebbe spingere gli investitori a rivedere le valutazioni del settore tech.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 6.8,
+          "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+          "etf_tickers": [
+            "QQQ",
+            "SMH"
+          ]
+        }
+      ]
+    },
+    "Financials": {
+      "count": 6,
+      "top": [
+        {
+          "headline": "Rendimento Treasury 10 anni supera il 5%",
+          "summary": "Il rialzo dei rendimenti obbligazionari spinge gli ETF di mercato e di obbligazioni verso la cautela, mentre gli ETF energetici beneficiano dell’aumento dei prezzi del petrolio.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 8.7,
+          "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "etf_tickers": [
+            "SPY",
+            "XLE"
+          ]
+        },
+        {
+          "headline": "Fed alza tassi, pressione sui mercati",
+          "summary": "Le minute indicano un tono più restrittivo, spingendo i mercati azionari verso la cautela e i bond verso rendimenti più alti.",
+          "impact": "bearish",
+          "source": "Federal Reserve",
+          "score": 7.4,
+          "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "etf_tickers": [
+            "SPY",
+            "VTI"
+          ]
+        },
+        {
+          "headline": "Attacchi cyber alle banche asiatiche causano $20m",
+          "summary": "Le violazioni di sicurezza nei sistemi bancari asiatici hanno provocato trasferimenti non autorizzati di circa 20 milioni di dollari, aumentando la pressione sui titoli del settore finanziario e potenzialmente spingendo gli investitori verso asset più sicuri.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 7.4,
+          "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+          "etf_tickers": [
+            "XLF"
+          ]
+        }
+      ]
+    },
+    "Energy": {
+      "count": 47,
+      "top": [
+        {
+          "headline": "Photos: Aftermath of US-Israeli strikes on Iran",
+          "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+          "impact": "bearish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Iran’s top security official vows retaliation",
+          "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "World reacts to renewed US-Israeli attacks on Iran",
+          "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Commodities": {
+      "count": 46,
+      "top": [
+        {
+          "headline": "America’s military supremacy is exposing the limits of its power",
+          "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "New wave of US-Iran strikes disrupts air travel across Middle East",
+          "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+          "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Real Estate": {
+      "count": 3,
+      "top": [
+        {
+          "headline": "Iran pledges military response after new US-Israel attacks on key officials",
+          "summary": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+          "summary": "The United States and Israel have launched a major new offensive against Iran, ending months of military stalemate and plunging the Middle East into renewed conflict just as global energy markets were beginning to recover from the unprecedented supply shock of 2026. The operation, launched overnight on January 1–2, targeted Iran’s political and military leadership, nuclear infrastructure, and military capabilities. The Israel Defense Forces said it had struck hundreds of military targets across the country. President Donald Trump told…",
+          "impact": "bullish",
+          "source": "OilPrice",
+          "score": 10.0,
+          "link": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Trono: USA lancia nuovi attacchi aerei su Iran",
+          "summary": "L’azione militare americana potrebbe aumentare la volatilità del mercato energetico, spingendo i prezzi del petrolio verso l’alto e favorendo gli ETF del settore Energy.",
+          "impact": "bullish",
+          "source": "CNBC World",
+          "score": 8.1,
+          "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+          "etf_tickers": [
+            "XLE"
+          ]
+        }
+      ]
+    },
+    "Industrials": {
+      "count": 44,
+      "top": [
+        {
+          "headline": "As US, Israel resume strikes on Iran, what happens next?",
+          "summary": "Trump says attacks are &#039;not over by a long shot&#039;, while Tehran warns Washington, Israel to face unprecedented strikes.",
+          "impact": "neutral",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+          "summary": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+          "etf_tickers": []
+        },
+        {
+          "headline": "Photos: Iranians rally against new wave of US and Israeli strikes",
+          "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran&#039;s sovereignty with recent attacks.",
+          "impact": "bullish",
+          "source": "Al Jazeera",
+          "score": 10.0,
+          "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Bonds": {
+      "count": 3,
+      "top": [
+        {
+          "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+          "impact": "bullish",
+          "source": "CNBC Finance",
+          "score": 10.0,
+          "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+          "etf_tickers": []
+        }
+      ]
+    },
+    "Crypto": {
+      "count": 2,
+      "top": [
+        {
+          "headline": "Crude sale in offshore, Bitcoin scende",
+          "summary": "Il rialzo del petrolio favorisce gli ETF energetici, mentre la caduta di Bitcoin penalizza gli ETF cripto.",
+          "impact": "mixed",
+          "source": "MarketWatch",
+          "score": 8.1,
+          "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+          "etf_tickers": [
+            "XLE"
+          ]
+        },
+        {
+          "headline": "Crisi petrolifera spinge i prezzi al rialzo",
+          "summary": "L’aumento dei prezzi del petrolio a causa delle tensioni con l’Iran e le recenti azioni militari degli Stati Uniti e Israele mette sotto pressione gli ETF energetici, mentre la volatilità del mercato delle criptovalute potrebbe spingere gli investitori verso asset più sicuri.",
+          "impact": "bearish",
+          "source": "Seeking Alpha",
+          "score": 8.1,
+          "link": "https://seekingalpha.com/news/4687976-oil-climbs-fresh-us-israeli-strikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+          "etf_tickers": [
+            "XLE"
+          ]
+        }
+      ]
+    },
+    "Consumers": {
+      "count": 1,
+      "top": [
+        {
+          "headline": "Interruzione voli Medio Oriente dopo attacchi Iran",
+          "summary": "Le interruzioni dei voli a Dubai e Muscat hanno spinto i mercati a ribadire la sensibilità al rischio geopolitico, con impatti negativi sui settori dei viaggi e dei consumi.",
+          "impact": "bearish",
+          "source": "CNBC World",
+          "score": 7.4,
+          "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+          "etf_tickers": [
+            "SPY",
+            "VTI"
+          ]
+        }
+      ]
+    }
+  },
+  "rotation_signals": [
+    {
+      "signal": "rotazione verso obbligazioni a lungo termine",
+      "source": "CNBC World",
+      "score": 8.7
+    },
+    {
+      "signal": "energia",
+      "source": "BBC World",
+      "score": 8.7
+    },
+    {
+      "signal": "Energy to Crypto",
+      "source": "Seeking Alpha",
+      "score": 8.1
+    },
+    {
+      "signal": "Energy",
+      "source": "CNBC World",
+      "score": 8.1
+    },
+    {
+      "signal": "Energy & International",
+      "source": "CNBC World",
+      "score": 8.1
+    }
+  ],
+  "articles": [
+    {
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 03:28",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
+      "date": "2027-01-02 14:29",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/turkiye-tells-iran-ready-to-help-restart-diplomacy-after-us-israeli-strikes?traffic_source=rss",
+      "date": "2027-01-02 14:25",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "No deaths or injuries reported at any of the US embassy buildings as Tehran retaliates against US-Israeli strikes.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss",
+      "date": "2027-01-02 14:03",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Eisenkot pledges to cripple Iran&#039;s nuclear and military capabilities as Israel renews its campaign against Tehran",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss",
+      "date": "2027-01-02 14:01",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Missiles over occupied West Bank as Iran retaliates for US-Israeli strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "As Iran retaliates, Palestinians in the occupied West Bank face missile and debris threats with few shelters.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/missiles-over-occupied-west-bank-as-iran-retaliates-for-us-israeli-strikes?traffic_source=rss",
+      "date": "2027-01-02 13:24",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Photos: Aftermath of US-Israeli strikes on Iran",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+      "date": "2027-01-02 12:08",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran’s top security official vows retaliation",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+      "date": "2027-01-02 11:38",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "World reacts to renewed US-Israeli attacks on Iran",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+      "date": "2027-01-02 11:19",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "America’s military supremacy is exposing the limits of its power",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
+      "date": "2027-01-02 11:02",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+      "date": "2027-01-02 10:43",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "As US, Israel resume strikes on Iran, what happens next?",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Trump says attacks are &#039;not over by a long shot&#039;, while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "date": "2027-01-02 10:00",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "President Joseph Aoun urges people &#039;not to embroil Lebanon&#039; into other peoples&#039; wars as US and Israel attack Iran again.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "date": "2027-01-02 09:43",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran pledges military response after new US-Israel attacks on key officials",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Senior officials, facilities and civilian infrastructure are being attacked again as the internet is cut off in Iran.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "date": "2027-01-02 09:03",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Photos: Iranians rally against new wave of US and Israeli strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran&#039;s sovereignty with recent attacks.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "date": "2027-01-02 08:57",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "date": "2027-01-02 08:48",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iran&#039;s IRGC says it targeted US bases and a radar site in four Gulf countries.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "date": "2027-01-02 08:42",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+      "date": "2027-01-02 08:37",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+      "source": "Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+      "date": "2027-01-02 08:32",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "source": "CNBC Finance",
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "date": "2026-12-28 17:31",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "Oil and gas export operations across the Middle East are facing renewed disruptions as the U.S.-Israeli war with Iran escalates, triggering emergency port closures, tanker evacuations and production shutdowns across several countries. Iran’s Islamic Revolutionary Guard Corps (IRGC) has announced a ban on oil tankers docking at terminals across the Persian Gulf and Gulf of Oman, threatening to strike energy facilities that disregard the order. In a further escalation, Iran's Fars News Agency reported that tankers had less than an hour to move…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html",
+      "date": "2027-01-02 13:57",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "A wave of airstrikes has hit Iraq as renewed fighting between the U.S., Israel, and Iran quickly spills over into the wider Middle East. Explosions have been reported in Baghdad, Karbala, Anbar, Wasit and Saladin provinces, with several facilities belonging to Iraq’s Popular Mobilization Forces (PMF) coming under attack. The PMF, an umbrella organization encompassing several powerful Iran-backed militias, said at least 10 people had been killed and another 10 wounded, according to Reuters. Neither Washington nor Israel has publicly claimed…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+      "date": "2027-01-02 09:42",
+      "score": 10.0,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "U.S. and Israel Reignite Iran War With Massive Wave of Strikes",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "The United States and Israel have launched a major new offensive against Iran, ending months of military stalemate and plunging the Middle East into renewed conflict just as global energy markets were beginning to recover from the unprecedented supply shock of 2026. The operation, launched overnight on January 1–2, targeted Iran’s political and military leadership, nuclear infrastructure, and military capabilities. The Israel Defense Forces said it had struck hundreds of military targets across the country. President Donald Trump told…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html",
+      "date": "2027-01-02 09:09",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+      "date": "2027-01-01 22:00",
+      "score": 10.0,
+      "impact": "bullish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+      "headline_it": "",
+      "summary_it": "",
+      "summary_en": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump’s proposed tariff increases could severely disrupt manufacturing on both sides of the border, according to CBC. Trump threatened in August to double import duties on Canadian vehicles, auto parts and steel to 50 per cent effective Jan. 1. However, the White House has yet to issue formal orders or clarify whether existing exemptions under the Canada-U.S.-Mexico Agreement (CUSMA) would remain in place. Decades of economic integration have…",
+      "source": "OilPrice",
+      "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+      "date": "2026-12-31 22:00",
+      "score": 10.0,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "10-year Treasury yield jumps to 5.2% to end 2026 as oil rallies on Iran report",
+      "headline_it": "Rendimento Treasury 10 anni supera il 5%",
+      "summary_it": "Il rialzo dei rendimenti obbligazionari spinge gli ETF di mercato e di obbligazioni verso la cautela, mentre gli ETF energetici beneficiano dell’aumento dei prezzi del petrolio.",
+      "summary_en": "The key benchmark for U.S. loans ended the year above 5% for the first time since 2001 as investors weigh inflation, rate hikes and political risk.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "date": "2026-12-31 21:09",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "XLE"
+      ],
+      "rotation": "rotazione verso obbligazioni a lungo termine"
+    },
+    {
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "headline_it": "Iran minaccia USA, prezzi petrolio salgono",
+      "summary_it": "L’aumento del 6% nei prezzi del petrolio spinge gli ETF energetici verso rialzi, mentre il mercato azionario globale potrebbe registrare volatilità a causa delle tensioni geopolitiche.",
+      "summary_en": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31 12:33",
+      "score": 8.7,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "USO"
+      ],
+      "rotation": "energia"
+    },
+    {
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "headline_it": "Crude sale in offshore, Bitcoin scende",
+      "summary_it": "Il rialzo del petrolio favorisce gli ETF energetici, mentre la caduta di Bitcoin penalizza gli ETF cripto.",
+      "summary_en": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "date": "2027-01-02 02:26",
+      "score": 8.1,
+      "impact": "mixed",
+      "sectors": [
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "headline_it": "IA autonoma minaccia sicurezza bancaria",
+      "summary_it": "La minaccia di agenti AI autonomi potrebbe spaventare gli investitori, indebolendo la fiducia nei titoli tecnologici e nei fondi di mercato ampio. Gli ETF legati a tecnologia e al mercato generale potrebbero subire pressioni di vendita.",
+      "summary_en": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+      "source": "MarketWatch",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "date": "2027-01-01 17:45",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Financials",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Oil climbs on crypto exchange as Iran mulls tanker attacks after fresh U.S.-Israeli strikes",
+      "headline_it": "Crisi petrolifera spinge i prezzi al rialzo",
+      "summary_it": "L’aumento dei prezzi del petrolio a causa delle tensioni con l’Iran e le recenti azioni militari degli Stati Uniti e Israele mette sotto pressione gli ETF energetici, mentre la volatilità del mercato delle criptovalute potrebbe spingere gli investitori verso asset più sicuri.",
+      "summary_en": "Hyperliquid's WTI oil contract jumps more than 12% to $90.93 a barrel as Iran threatens tanker attacks after U.S.-Israeli strikes.",
+      "source": "Seeking Alpha",
+      "link": "https://seekingalpha.com/news/4687976-oil-climbs-fresh-us-israeli-strikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "date": "2027-01-02 13:18",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Crypto",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "Energy to Crypto"
+    },
+    {
+      "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+      "headline_it": "Trono: USA lancia nuovi attacchi aerei su Iran",
+      "summary_it": "L’azione militare americana potrebbe aumentare la volatilità del mercato energetico, spingendo i prezzi del petrolio verso l’alto e favorendo gli ETF del settore Energy.",
+      "summary_en": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "date": "2027-01-02 13:49",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Real Estate"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "Energy"
+    },
+    {
+      "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+      "headline_it": "Conflitto Iran-EEUU: rischio di blocco energetico",
+      "summary_it": "Il prolungamento del conflitto potrebbe intensificare le sanzioni e la tensione sul mercato petrolifero, penalizzando gli ETF energetici e quelli internazionali con esposizione al Medio Oriente.",
+      "summary_en": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+      "date": "2027-01-01 08:05",
+      "score": 8.1,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "Energy & International"
+    },
+    {
+      "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+      "headline_it": "Prezzi petrolio in forte rialzo a causa di potenziali attacchi su Iran",
+      "summary_it": "L’aumento dei prezzi del petrolio favorisce gli ETF energetici, potenziando i rendimenti di fondi come USO.",
+      "summary_en": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "date": "2026-12-31 20:07",
+      "score": 8.1,
+      "impact": "bullish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [
+        "USO"
+      ],
+      "rotation": "rotazione verso Energy"
+    },
+    {
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "headline_it": "Fed alza tassi, pressione sui mercati",
+      "summary_it": "Le minute indicano un tono più restrittivo, spingendo i mercati azionari verso la cautela e i bond verso rendimenti più alti.",
+      "summary_en": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "date": "2026-12-30 19:00",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Bonds",
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Bonds",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "rotazione verso obbligazioni"
+    },
+    {
+      "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+      "headline_it": "Interruzione voli Medio Oriente dopo attacchi Iran",
+      "summary_it": "Le interruzioni dei voli a Dubai e Muscat hanno spinto i mercati a ribadire la sensibilità al rischio geopolitico, con impatti negativi sui settori dei viaggi e dei consumi.",
+      "summary_en": "Emirates airline temporarily suspended check-in for flights departing from Dubai, with several UAE-bound flights landing in neighboring Muscat in Oman.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+      "date": "2027-01-02 10:42",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Consumers",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "possibile spostamento verso settori più stabili come utility e consumer staples"
+    },
+    {
+      "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+      "headline_it": "Progetto golf Trump approvato nonostante opposizione",
+      "summary_it": "L’approvazione del progetto di golf a DC potrebbe generare incertezza politica e pressione sui mercati, con potenziali effetti negativi sui fondi a gestione attiva.",
+      "summary_en": "The New Year's Eve vote allows Trump's proposal to move forward just before the new Democratic Congress is sworn in",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
+      "date": "2026-12-31 23:47",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+      "headline_it": "Attacchi cyber alle banche asiatiche causano $20m",
+      "summary_it": "Le violazioni di sicurezza nei sistemi bancari asiatici hanno provocato trasferimenti non autorizzati di circa 20 milioni di dollari, aumentando la pressione sui titoli del settore finanziario e potenzialmente spingendo gli investitori verso asset più sicuri.",
+      "summary_en": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+      "date": "2026-12-30 07:50",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Financials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLF"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+      "headline_it": "Minas Houthi minano porto petrolifero del Mar Rosso",
+      "summary_it": "La scoperta di mine ha aumentato l’incertezza sul flusso del petrolio, spingendo gli investitori a riconsiderare l’esposizione al settore energetico e a cercare rifugio in asset più stabili.",
+      "summary_en": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "date": "2026-12-31 17:45",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "Energy to defensive"
+    },
+    {
+      "title": "Jeremy Bowen: Successful wars have clear strategic objectives - this one hasn't",
+      "headline_it": "Conflitto Iran-USA: impatto su mercati e energia",
+      "summary_it": "La guerra imminente tra Iran e USA potrebbe aumentare la volatilità dei mercati globali e spingere i prezzi del petrolio, influenzando negativamente gli ETF di settore energetico e di mercato ampio.",
+      "summary_en": "The United States and Israel have reignited their war against Iran. But what is the objective of this conflict?",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 13:33",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "rotazione verso settori energetici e di sicurezza"
+    },
+    {
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "headline_it": "Attacchi US-Israelei su Iran: impatto sul mercato",
+      "summary_it": "Le operazioni militari aumentano l’incertezza geopolitica, spingendo i mercati verso la volatilità e potenzialmente riducendo la fiducia negli ETF a esposizione globale.",
+      "summary_en": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 14:05",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "headline_it": "Conflitto in Gaza spinge i mercati a ribadire la cautela",
+      "summary_it": "L’aumento delle tensioni in Medio Oriente fa scendere i mercati azionari globali, con particolare impatto sui fondi azionari a livello mondiale e internazionale.",
+      "summary_en": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01 22:20",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY"
+      ],
+      "rotation": "rotazione verso obbligazioni e oro"
+    },
+    {
+      "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+      "headline_it": "Miliband avverte pericolo geopolitico 2027",
+      "summary_it": "Le tensioni geopolitiche potrebbero indebolire i mercati globali, spingendo gli investitori verso asset più sicuri. Gli ETF di mercato ampio e internazionale potrebbero subire pressioni a breve termine.",
+      "summary_en": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 06:01",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "VTI"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+      "headline_it": "Crollo dei mercati globale per la guerra Ucraina-Russia",
+      "summary_it": "Il cessate il fuoco di 48 ore ha rafforzato la paura di un prolungamento del conflitto, spingendo i mercati a ribassare, con particolare impatto sui titoli di settore internazionale e sui mercati emergenti.",
+      "summary_en": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31 20:15",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "How fresh attacks on Iran by US and Israel have unfolded",
+      "headline_it": "Attacchi al Golfo spingono i prezzi del petrol",
+      "summary_it": "Le recenti aggressioni hanno aumentato l’incertezza sul mercato energetico, spingendo i prezzi del petrolio verso l’alto e favorendo gli ETF di settore energetico. Gli investitori potrebbero spostare capitali verso asset più sicuri in risposta all’instabilità geopolitica.",
+      "summary_en": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 11:15",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "XLE"
+      ],
+      "rotation": "possibile spostamento verso asset difensivi"
+    },
+    {
+      "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+      "headline_it": "Russianti preoccupati per 2027: guerra continua",
+      "summary_it": "L’incertezza geopolitica e l’instabilità economica in Russia potrebbero indebolire i mercati internazionali, spingendo gli investitori verso ETF più stabili.",
+      "summary_en": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01 14:39",
+      "score": 7.4,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "VTI"
+      ],
+      "rotation": "possibile spostamento verso asset rifugio"
+    },
+    {
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "headline_it": "Regolamentazione CRA: soglie annuali per le banche",
+      "summary_it": "Le nuove soglie di dimensione degli asset impattano le banche, con potenziali effetti sul settore finanziario e sul mercato azionario complessivo.",
+      "summary_en": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "source": "Federal Reserve",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "date": "2026-12-29 19:00",
+      "score": 6.8,
+      "impact": "neutral",
+      "sectors": [
+        "Broad Market",
+        "Financials"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "SPY",
+        "XLF"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "headline_it": "UK ritira personale dall'Iran",
+      "summary_it": "La sospensione del personale diplomatico e la minaccia di azioni militari aumentano l'incertezza geopolitica, influenzando negativamente i mercati internazionali.",
+      "summary_en": "President Donald Trump is expected to meet with his national security team Friday to discuss Iran, a U.S. official told Axios.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "date": "2027-01-01 21:01",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Commodities",
+      "etf_tickers": [],
+      "rotation": ""
+    },
+    {
+      "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "headline_it": "Rischio cyber diminuito, NSA spinge upgrade",
+      "summary_it": "La riduzione dei rischi cyber può alleviare pressione sui titoli tecnologici, ma l’urgente richiesta di aggiornamenti di sicurezza potrebbe spingere gli investitori a rivedere le valutazioni del settore tech.",
+      "summary_en": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+      "source": "CNBC World",
+      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "date": "2026-12-31 17:37",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International",
+        "Tech & Semiconductors"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ",
+        "SMH"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "headline_it": "Arma di massima potenza US colpisce isola iraniana",
+      "summary_it": "L’uso di un’arma di grande potenza potrebbe spingere i mercati verso una maggiore volatilità, con potenziali ripercussioni sui settori industriali e di difesa.",
+      "summary_en": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02 14:34",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "Industrials",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "QQQ"
+      ],
+      "rotation": ""
+    },
+    {
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "headline_it": "Cuba sotto osservazione dopo attacco USA",
+      "summary_it": "L’attacco a un magazzino di Havana potrebbe aumentare la volatilità globale e spingere gli investitori verso asset più sicuri, influenzando i fondi a livello mondiale e internazionale.",
+      "summary_en": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+      "source": "BBC World",
+      "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30 19:59",
+      "score": 6.8,
+      "impact": "bearish",
+      "sectors": [
+        "Broad Market",
+        "Commodities",
+        "Energy",
+        "International"
+      ],
+      "primary_sector": "Broad Market",
+      "etf_tickers": [
+        "VTI"
+      ],
+      "rotation": ""
+    }
+  ]
+}
